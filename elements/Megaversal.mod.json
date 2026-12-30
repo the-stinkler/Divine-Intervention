@@ -25,6 +25,12 @@
         "value": "CUSTOM:AssimilatedSheep"
       },
       {
+        "value": "CUSTOM:Biobomb"
+      },
+      {
+        "value": "CUSTOM:Bomber"
+      },
+      {
         "value": "CUSTOM:Brute"
       },
       {
@@ -35,6 +41,12 @@
       },
       {
         "value": "CUSTOM:ClonedSacculite"
+      },
+      {
+        "value": "CUSTOM:ClonedSearer"
+      },
+      {
+        "value": "CUSTOM:ConvertedETrooper"
       },
       {
         "value": "CUSTOM:DevistZombie"
@@ -100,6 +112,9 @@
         "value": "CUSTOM:MegaversalSheep"
       },
       {
+        "value": "CUSTOM:Murus"
+      },
+      {
         "value": "CUSTOM:OrbProjectile"
       },
       {
@@ -113,12 +128,6 @@
       },
       {
         "value": "CUSTOM:Summoner"
-      },
-      {
-        "value": "CUSTOM:Murus"
-      },
-      {
-        "value": "CUSTOM:ClonedSearer"
       },
       {
         "value": "CUSTOM:Woolhaven"

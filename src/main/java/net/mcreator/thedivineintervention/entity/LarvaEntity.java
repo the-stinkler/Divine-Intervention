@@ -7,12 +7,7 @@ import net.minecraftforge.network.NetworkHooks;
 
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.entity.npc.Villager;
-import net.minecraft.world.entity.monster.Skeleton;
 import net.minecraft.world.entity.monster.Monster;
-import net.minecraft.world.entity.animal.Pig;
-import net.minecraft.world.entity.animal.Cow;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
@@ -34,6 +29,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 
+import net.mcreator.thedivineintervention.procedures.RelationsProcedure;
 import net.mcreator.thedivineintervention.procedures.InfectionMobProcedure;
 import net.mcreator.thedivineintervention.procedures.AnimalsLarvaeSpawnProcedure;
 import net.mcreator.thedivineintervention.init.TheDivineInterventionModEntities;
@@ -58,21 +54,37 @@ public class LarvaEntity extends Monster {
 	@Override
 	protected void registerGoals() {
 		super.registerGoals();
-		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, Player.class, false, false));
-		this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Pig.class, false, false));
-		this.targetSelector.addGoal(3, new NearestAttackableTargetGoal(this, Skeleton.class, false, false));
-		this.targetSelector.addGoal(4, new NearestAttackableTargetGoal(this, Cow.class, false, false));
-		this.targetSelector.addGoal(5, new NearestAttackableTargetGoal(this, Villager.class, false, false));
-		this.goalSelector.addGoal(6, new MeleeAttackGoal(this, 1.2, false) {
+		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false) {
+			@Override
+			public boolean canUse() {
+				double x = LarvaEntity.this.getX();
+				double y = LarvaEntity.this.getY();
+				double z = LarvaEntity.this.getZ();
+				Entity entity = LarvaEntity.this;
+				Level world = LarvaEntity.this.level();
+				return super.canUse() && RelationsProcedure.execute(entity);
+			}
+
+			@Override
+			public boolean canContinueToUse() {
+				double x = LarvaEntity.this.getX();
+				double y = LarvaEntity.this.getY();
+				double z = LarvaEntity.this.getZ();
+				Entity entity = LarvaEntity.this;
+				Level world = LarvaEntity.this.level();
+				return super.canContinueToUse() && RelationsProcedure.execute(entity);
+			}
+		});
+		this.goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.2, false) {
 			@Override
 			protected double getAttackReachSqr(LivingEntity entity) {
 				return this.mob.getBbWidth() * this.mob.getBbWidth() + entity.getBbWidth();
 			}
 		});
-		this.goalSelector.addGoal(7, new RandomStrollGoal(this, 1));
-		this.targetSelector.addGoal(8, new HurtByTargetGoal(this));
-		this.goalSelector.addGoal(9, new RandomLookAroundGoal(this));
-		this.goalSelector.addGoal(10, new FloatGoal(this));
+		this.goalSelector.addGoal(3, new RandomStrollGoal(this, 1));
+		this.targetSelector.addGoal(4, new HurtByTargetGoal(this));
+		this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
+		this.goalSelector.addGoal(6, new FloatGoal(this));
 	}
 
 	@Override

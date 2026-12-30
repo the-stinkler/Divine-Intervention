@@ -9,8 +9,8 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalPigEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalPigRenderer.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_pig_spawn_egg.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_pig_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalPigRenderer.java"
         ]
       }
     },
@@ -61,9 +61,9 @@
       "registry_name": "cultist",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/CultistRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/cultist_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/entity/CultistEntity.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/cultist_spawn_egg.json"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/CultistRenderer.java"
         ]
       }
     },
@@ -91,10 +91,10 @@
       "registry_name": "disguised_pig",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/disguised_pig_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedPigRenderer.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedPigEntity.java",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_pig_biome_modifier.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/disguised_pig_spawn_egg.json",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_pig_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedPigEntity.java"
         ]
       }
     },
@@ -622,8 +622,8 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/thedivineintervention/entity/ClonedSacculiteEntity.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/cloned_sacculite_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedSacculiteRenderer.java"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedSacculiteRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/cloned_sacculite_spawn_egg.json"
         ]
       }
     },
@@ -1054,9 +1054,9 @@
       "registry_name": "flying_sacculite",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/FlyingSacculiteRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/FlyingSacculiteEntity.java",
           "src/main/resources/assets/the_divine_intervention/models/item/flying_sacculite_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/FlyingSacculiteEntity.java"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/FlyingSacculiteRenderer.java"
         ]
       }
     },
@@ -1249,8 +1249,8 @@
       "registry_name": "summoner",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/summoner_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/entity/SummonerEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/summoner_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/SummonerRenderer.java"
         ]
       }
@@ -1297,10 +1297,10 @@
       "registry_name": "brute",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/brute_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/BruteRenderer.java",
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/brute_biome_modifier.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/BruteEntity.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/BruteEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/brute_spawn_egg.json"
         ]
       }
     },
@@ -1312,9 +1312,9 @@
       "registry_name": "megaversal_cow",
       "metadata": {
         "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_cow_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalCowEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalCowRenderer.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_cow_spawn_egg.json"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalCowRenderer.java"
         ]
       }
     },
@@ -1326,10 +1326,10 @@
       "registry_name": "disguised_cow",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedCowRenderer.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedCowEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/disguised_cow_spawn_egg.json",
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_cow_biome_modifier.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/disguised_cow_spawn_egg.json"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedCowRenderer.java"
         ]
       }
     },
@@ -1674,10 +1674,10 @@
       "registry_name": "e_trooper",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ETrooperRenderer.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/e_trooper_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/entity/ETrooperEntity.java",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_trooper_biome_modifier.json"
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_trooper_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ETrooperRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/e_trooper_spawn_egg.json"
         ]
       }
     },
@@ -1690,9 +1690,9 @@
       "metadata": {
         "files": [
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/cloned_phayrector_biome_modifier.json",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedPhayrectorRenderer.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/ClonedPhayrectorEntity.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/cloned_phayrector_spawn_egg.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/cloned_phayrector_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedPhayrectorRenderer.java"
         ]
       }
     },
@@ -1840,10 +1840,10 @@
       "registry_name": "enslaved_patroller",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/EnslavedPatrollerEntity.java",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/EnslavedPatrollerRenderer.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/enslaved_patroller_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/model/EnslavedPatrollerModel.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/EnslavedPatrollerEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/EnslavedPatrollerModel.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/enslaved_patroller_spawn_egg.json"
         ]
       }
     },
@@ -1856,9 +1856,9 @@
       "metadata": {
         "files": [
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_scout_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EScoutRenderer.java",
           "src/main/resources/assets/the_divine_intervention/models/item/e_scout_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/EScoutEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EScoutRenderer.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/EScoutEntity.java"
         ]
       }
     },
@@ -1905,9 +1905,9 @@
       "metadata": {
         "files": [
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_chicken_biome_modifier.json",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedChickenRenderer.java",
           "src/main/resources/assets/the_divine_intervention/models/item/disguised_chicken_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedChickenEntity.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedChickenEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedChickenRenderer.java"
         ]
       }
     },
@@ -2004,10 +2004,10 @@
       "registry_name": "disguised_sheep",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedSheepEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedSheepRenderer.java",
           "src/main/resources/assets/the_divine_intervention/models/item/disguised_sheep_spawn_egg.json",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_sheep_biome_modifier.json"
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_sheep_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedSheepEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedSheepRenderer.java"
         ]
       }
     },
@@ -2105,9 +2105,9 @@
       "registry_name": "megaversal_sheep",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_sheep_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalSheepRenderer.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalSheepEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalSheepRenderer.java"
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_sheep_spawn_egg.json"
         ]
       }
     },
@@ -2119,9 +2119,9 @@
       "registry_name": "megaversal_chicken",
       "metadata": {
         "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalChickenRenderer.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalChickenEntity.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_chicken_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalChickenRenderer.java"
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_chicken_spawn_egg.json"
         ]
       }
     },
@@ -2256,9 +2256,9 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedPigEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/model/AssimilatedPigModel.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_pig_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedPigRenderer.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_pig_spawn_egg.json"
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/AssimilatedPigModel.java"
         ]
       }
     },
@@ -2289,10 +2289,10 @@
       "registry_name": "gunner",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/GunnerEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/GunnerRenderer.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/model/GunnerModel.java",
           "src/main/resources/assets/the_divine_intervention/models/item/gunner_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/GunnerRenderer.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/GunnerEntity.java"
         ]
       }
     },
@@ -2357,9 +2357,9 @@
       "registry_name": "assimilated_chicken",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedChickenEntity.java",
           "src/main/resources/assets/the_divine_intervention/models/item/assimilated_chicken_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedChickenRenderer.java"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedChickenRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedChickenEntity.java"
         ]
       }
     },
@@ -2402,8 +2402,8 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedCowRenderer.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedCowEntity.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_cow_spawn_egg.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_cow_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedCowEntity.java"
         ]
       }
     },
@@ -2416,8 +2416,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/item/assimilated_sheep_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedSheepEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedSheepRenderer.java"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedSheepRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedSheepEntity.java"
         ]
       }
     },
@@ -2584,9 +2584,9 @@
       "registry_name": "shock_trooper",
       "metadata": {
         "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/ShockTrooperEntity.java",
           "src/main/resources/assets/the_divine_intervention/models/item/shock_trooper_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/ShockTrooperRenderer.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/ShockTrooperEntity.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/model/ShockTrooperModel.java"
         ]
       }
@@ -2682,10 +2682,10 @@
       "registry_name": "butcher",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/model/ButcherModel.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/butcher_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/ButcherEntity.java",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/ButcherRenderer.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/ButcherEntity.java"
+          "src/main/resources/assets/the_divine_intervention/models/item/butcher_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/ButcherModel.java"
         ]
       }
     },
@@ -2770,9 +2770,9 @@
       "registry_name": "e_grenadier",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/e_grenadier_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/EGrenadierRenderer.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/EGrenadierEntity.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/EGrenadierEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/e_grenadier_spawn_egg.json"
         ]
       }
     },
@@ -2814,10 +2814,10 @@
       "registry_name": "e_medic",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EMedicRenderer.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/EMedicEntity.java",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_medic_biome_modifier.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/e_medic_spawn_egg.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/e_medic_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EMedicRenderer.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_medic_biome_modifier.json"
         ]
       }
     },
@@ -2961,11 +2961,11 @@
       "registry_name": "murus",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/MurusEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MurusRenderer.java",
           "src/main/resources/assets/the_divine_intervention/models/item/murus_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/entity/model/MurusModel.java",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/murus_biome_modifier.json"
+          "src/main/java/net/mcreator/thedivineintervention/entity/MurusEntity.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/murus_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MurusRenderer.java"
         ]
       }
     },
@@ -3116,12 +3116,12 @@
       "registry_name": "cloned_searer",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/model/ClonedSearerModel.java",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/cloned_searer_biome_modifier.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/layer/ClonedSearerLayer.java",
           "src/main/resources/assets/the_divine_intervention/models/item/cloned_searer_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/ClonedSearerModel.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/ClonedSearerEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedSearerRenderer.java"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedSearerRenderer.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/cloned_searer_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/layer/ClonedSearerLayer.java"
         ]
       }
     },
@@ -3133,11 +3133,11 @@
       "registry_name": "woolhaven",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/entity/model/WoolhavenModel.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/woolhaven_biome_modifier.json",
           "src/main/resources/assets/the_divine_intervention/models/item/woolhaven_spawn_egg.json",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/WoolhavenRenderer.java",
           "src/main/java/net/mcreator/thedivineintervention/entity/WoolhavenEntity.java",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/woolhaven_biome_modifier.json"
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/WoolhavenRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/WoolhavenModel.java"
         ]
       }
     },
@@ -3155,24 +3155,9 @@
           {
             "name": "entity",
             "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
           }
-        ]
+        ],
+        "return_type": "logic"
       }
     },
     {
@@ -3184,9 +3169,9 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/item/bomber_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/BomberRenderer.java",
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/bomber_biome_modifier.json",
-          "src/main/java/net/mcreator/thedivineintervention/entity/BomberEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/BomberRenderer.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/BomberEntity.java"
         ]
       }
     },
@@ -3228,10 +3213,10 @@
       "registry_name": "biobomb",
       "metadata": {
         "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/BiobombRenderer.java",
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/biobomb_biome_modifier.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/biobomb_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/entity/BiobombEntity.java",
-          "src/main/java/net/mcreator/thedivineintervention/client/renderer/BiobombRenderer.java"
+          "src/main/resources/assets/the_divine_intervention/models/item/biobomb_spawn_egg.json"
         ]
       }
     }
@@ -3258,21 +3243,6 @@
   ],
   "sound_elements": [],
   "tag_elements": {
-    "BLOCKS:mod:stone": [
-      "Blocks.STONE#0",
-      "Blocks.COBBLESTONE",
-      "Blocks.STONEBRICK#0",
-      "Blocks.STONEBRICK#1",
-      "Blocks.MONSTER_EGG#0",
-      "Blocks.MONSTER_EGG#1",
-      "Blocks.MONSTER_EGG#2",
-      "Blocks.MONSTER_EGG#3",
-      "Blocks.MONSTER_EGG#4",
-      "Blocks.MONSTER_EGG#5",
-      "Blocks.DEEPSLATE",
-      "Blocks.COBBLED_DEEPSLATE",
-      "Blocks.MONSTER_EGG#6"
-    ],
     "BLOCKS:mod:blacklist": [
       "Blocks.WARPED_PLANKS",
       "Blocks.WARPED_STEM",
@@ -3364,6 +3334,21 @@
       "CUSTOM:TickingFleshBlock",
       "CUSTOM:DevistSand",
       "CUSTOM:TickingDevistSand"
+    ],
+    "BLOCKS:mod:stone": [
+      "Blocks.STONE#0",
+      "Blocks.COBBLESTONE",
+      "Blocks.STONEBRICK#0",
+      "Blocks.STONEBRICK#1",
+      "Blocks.MONSTER_EGG#0",
+      "Blocks.MONSTER_EGG#1",
+      "Blocks.MONSTER_EGG#2",
+      "Blocks.MONSTER_EGG#3",
+      "Blocks.MONSTER_EGG#4",
+      "Blocks.MONSTER_EGG#5",
+      "Blocks.DEEPSLATE",
+      "Blocks.COBBLED_DEEPSLATE",
+      "Blocks.MONSTER_EGG#6"
     ],
     "BLOCKS:mod:rare_ore": [
       "Blocks.DEEPSLATE_COAL_ORE",
