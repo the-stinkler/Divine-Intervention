@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "the_divine_intervention:afflicted_plains",
+  "features": "the_divine_intervention:forgetmenot",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "the_divine_intervention:block/ammonite_ore",
+    "particle": "the_divine_intervention:block/ammonite_ore"
+  },
+  "render_type": "solid"
+}

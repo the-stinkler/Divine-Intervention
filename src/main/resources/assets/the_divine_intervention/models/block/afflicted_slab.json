@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "the_divine_intervention:block/afflicted_planks",
+    "bottom": "the_divine_intervention:block/afflicted_planks",
+    "top": "the_divine_intervention:block/afflicted_planks",
+    "side": "the_divine_intervention:block/afflicted_planks"
+  },
+  "render_type": "solid"
+}

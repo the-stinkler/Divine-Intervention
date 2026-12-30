@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:granite_wall",
+    "minecraft:diorite_wall",
+    "minecraft:andesite_wall",
+    "minecraft:cobbled_deepslate_wall",
+    "minecraft:polished_deepslate_wall",
+    "minecraft:deepslate_tile_wall",
+    "minecraft:deepslate_brick_wall",
+    "minecraft:mud_brick_wall",
+    "minecraft:blackstone_wall",
+    "minecraft:polished_blackstone_brick_wall",
+    "minecraft:polished_blackstone_wall",
+    "minecraft:sandstone_wall",
+    "minecraft:red_sandstone_wall",
+    "minecraft:brick_wall"
+  ]
+}

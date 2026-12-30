@@ -1,0 +1,7 @@
+{
+  "parent": "the_divine_intervention:custom/gun",
+  "textures": {
+    "0": "the_divine_intervention:block/rifle",
+    "particle": "the_divine_intervention:item/rifle_2d"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_fv": 73,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "when_caused_by_living_non_player",
+    "effects": "thorns",
+    "normalDeathMessage": "%1$s grew",
+    "itemDeathMessage": "%1$s has grown due to %2$s using %3$s",
+    "playerDeathMessage": "%1$s grew whilst trying to escape %2$s"
+  }
+}

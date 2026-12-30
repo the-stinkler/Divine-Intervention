@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "the_divine_intervention:ammonite"
+    }
+  },
+  "result": {
+    "item": "the_divine_intervention:ammonitan_armor_boots",
+    "count": 1
+  }
+}

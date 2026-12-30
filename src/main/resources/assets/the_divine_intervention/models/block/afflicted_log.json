@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_divine_intervention:block/afflicted_log_top",
+    "up": "the_divine_intervention:block/afflicted_log_top",
+    "north": "the_divine_intervention:block/afflicted_log_side",
+    "east": "the_divine_intervention:block/afflicted_log_side",
+    "south": "the_divine_intervention:block/afflicted_log_side",
+    "west": "the_divine_intervention:block/afflicted_log_side",
+    "particle": "the_divine_intervention:block/afflicted_log_top"
+  },
+  "render_type": "solid"
+}

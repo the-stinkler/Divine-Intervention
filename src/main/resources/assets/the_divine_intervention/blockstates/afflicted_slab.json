@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "the_divine_intervention:block/afflicted_slab"
+    },
+    "type=top": {
+      "model": "the_divine_intervention:block/afflicted_slab_top"
+    },
+    "type=double": {
+      "model": "the_divine_intervention:block/afflicted_slab_full"
+    }
+  }
+}

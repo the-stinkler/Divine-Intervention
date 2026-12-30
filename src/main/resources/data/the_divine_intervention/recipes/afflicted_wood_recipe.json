@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "the_divine_intervention:afflicted_log"
+    }
+  },
+  "result": {
+    "item": "the_divine_intervention:afflicted_wood",
+    "count": 3
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_fence_gate",
+  "textures": {
+    "particle": "the_divine_intervention:block/afflicted_planks",
+    "texture": "the_divine_intervention:block/afflicted_planks"
+  },
+  "render_type": "solid"
+}

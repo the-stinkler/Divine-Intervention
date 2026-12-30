@@ -1,0 +1,429 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"searer.idle": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"searer": {
+					"position": {
+						"vector": [0, "-0.5+math.cos(query.anim_time * 180) * 0.5", 0]
+					}
+				},
+				"body": {
+					"rotation": {
+						"vector": ["-17.5-math.sin(query.anim_time * 180)*5", 0, 0]
+					}
+				},
+				"legroation1": {
+					"rotation": {
+						"vector": [0, 0, -50]
+					}
+				},
+				"legsegment1": {
+					"rotation": {
+						"vector": [0, 0, "105-math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legpart1": {
+					"rotation": {
+						"vector": [0, 0, -102.5]
+					}
+				},
+				"legend1": {
+					"rotation": {
+						"vector": [0, 0, "-42.5+math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legroation2": {
+					"rotation": {
+						"vector": [0, 0, -50]
+					}
+				},
+				"legsegment2": {
+					"rotation": {
+						"vector": [0, 0, "105-math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legpart2": {
+					"rotation": {
+						"vector": [0, 0, -102.5]
+					}
+				},
+				"legend2": {
+					"rotation": {
+						"vector": [0, 0, "-42.5+math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legroation3": {
+					"rotation": {
+						"vector": [0, 0, -50]
+					}
+				},
+				"legsegment3": {
+					"rotation": {
+						"vector": [0, 0, "105-math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legpart3": {
+					"rotation": {
+						"vector": [0, 0, -102.5]
+					}
+				},
+				"legend3": {
+					"rotation": {
+						"vector": [0, 0, "-42.5+math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legroation4": {
+					"rotation": {
+						"vector": [0, 0, 50]
+					}
+				},
+				"legsegment4": {
+					"rotation": {
+						"vector": [0, 0, "-105+math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legpart4": {
+					"rotation": {
+						"vector": [0, 0, 102.5]
+					}
+				},
+				"legend4": {
+					"rotation": {
+						"vector": [0, 0, "42.5-math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legroation5": {
+					"rotation": {
+						"vector": [0, 0, 50]
+					}
+				},
+				"legsegment5": {
+					"rotation": {
+						"vector": [0, 0, "-105+math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legpart5": {
+					"rotation": {
+						"vector": [0, 0, 102.5]
+					}
+				},
+				"legend5": {
+					"rotation": {
+						"vector": [0, 0, "42.5-math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legroation6": {
+					"rotation": {
+						"vector": [0, 0, 50]
+					}
+				},
+				"legsegment6": {
+					"rotation": {
+						"vector": [0, 0, "-105+math.cos(query.anim_time * 180)*2.5"]
+					}
+				},
+				"legpart6": {
+					"rotation": {
+						"vector": [0, 0, 102.5]
+					}
+				},
+				"legend6": {
+					"rotation": {
+						"vector": [0, 0, "42.5-math.cos(query.anim_time * 180)*2.5"]
+					}
+				}
+			}
+		},
+		"searer.walk": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"searer": {
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"body": {
+					"rotation": {
+						"vector": ["-17.5-math.sin(query.anim_time * 180)*5", 0, 0]
+					}
+				},
+				"legroation1": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time * 720) * 25", -50]
+					}
+				},
+				"legsegment1": {
+					"rotation": {
+						"vector": [0, 0, "102.5+math.clamp(math.cos(query.anim_time * 720) * 10,0,100)"]
+					}
+				},
+				"legpart1": {
+					"rotation": {
+						"vector": [0, 0, "-102.5+math.clamp(math.cos(query.anim_time * 720) * 10,0,100)"]
+					}
+				},
+				"legend1": {
+					"rotation": {
+						"vector": [0, 0, -40]
+					}
+				},
+				"legroation2": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time * 720+45) * 25", -50]
+					}
+				},
+				"legsegment2": {
+					"rotation": {
+						"vector": [0, 0, "102.5+math.clamp(math.cos(query.anim_time * 720+45) * 10,0,100)"]
+					}
+				},
+				"legpart2": {
+					"rotation": {
+						"vector": [0, 0, "-102.5+math.clamp(math.cos(query.anim_time * 720+45) * 10,0,100)"]
+					}
+				},
+				"legend2": {
+					"rotation": {
+						"vector": [0, 0, -40]
+					}
+				},
+				"legroation3": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time * 720-45) * 25", -50]
+					}
+				},
+				"legsegment3": {
+					"rotation": {
+						"vector": [0, 0, "102.5+math.clamp(math.cos(query.anim_time * 720-45) * 10,0,100)"]
+					}
+				},
+				"legpart3": {
+					"rotation": {
+						"vector": [0, 0, "-102.5+math.clamp(math.cos(query.anim_time * 720-45) * 10,0,100)"]
+					}
+				},
+				"legend3": {
+					"rotation": {
+						"vector": [0, 0, -40]
+					}
+				},
+				"legroation4": {
+					"rotation": {
+						"vector": [0, "math.sin(query.anim_time * 720) * 25", 50]
+					}
+				},
+				"legsegment4": {
+					"rotation": {
+						"vector": [0, 0, "-102.5-math.clamp(math.cos(query.anim_time * 720) * 10,0,100)"]
+					}
+				},
+				"legpart4": {
+					"rotation": {
+						"vector": [0, 0, "102.5-math.clamp(math.cos(query.anim_time * 720) * 10,0,100)"]
+					}
+				},
+				"legend4": {
+					"rotation": {
+						"vector": [0, 0, 40]
+					}
+				},
+				"legroation5": {
+					"rotation": {
+						"vector": [0, "math.sin(query.anim_time * 720+45) * 25", 50]
+					}
+				},
+				"legsegment5": {
+					"rotation": {
+						"vector": [0, 0, "-102.5-math.clamp(math.cos(query.anim_time * 720+45) * 10,0,100)"]
+					}
+				},
+				"legpart5": {
+					"rotation": {
+						"vector": [0, 0, "102.5-math.clamp(math.cos(query.anim_time * 720+45) * 10,0,100)"]
+					}
+				},
+				"legend5": {
+					"rotation": {
+						"vector": [0, 0, 40]
+					}
+				},
+				"legroation6": {
+					"rotation": {
+						"vector": [0, "math.sin(query.anim_time * 720-45) * 25", 50]
+					}
+				},
+				"legsegment6": {
+					"rotation": {
+						"vector": [0, 0, "-102.5-math.clamp(math.cos(query.anim_time * 720-45) * 10,0,100)"]
+					}
+				},
+				"legpart6": {
+					"rotation": {
+						"vector": [0, 0, "102.5-math.clamp(math.cos(query.anim_time * 720-45) * 10,0,100)"]
+					}
+				},
+				"legend6": {
+					"rotation": {
+						"vector": [0, 0, 40]
+					}
+				}
+			}
+		},
+		"searer.agro": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"searer": {
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"body": {
+					"rotation": {
+						"vector": ["-17.5-math.sin(query.anim_time * 360)*5", 0, 0]
+					}
+				},
+				"legroation1": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time * 1440) * 25", -50]
+					}
+				},
+				"legsegment1": {
+					"rotation": {
+						"vector": [0, 0, "102.5+math.clamp(math.cos(query.anim_time * 1440) * 10,0,100)"]
+					}
+				},
+				"legpart1": {
+					"rotation": {
+						"vector": [0, 0, "-102.5+math.clamp(math.cos(query.anim_time * 1440) * 10,0,100)"]
+					}
+				},
+				"legend1": {
+					"rotation": {
+						"vector": [0, 0, -40]
+					}
+				},
+				"legroation2": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time * 1440+45) * 25", -50]
+					}
+				},
+				"legsegment2": {
+					"rotation": {
+						"vector": [0, 0, "102.5+math.clamp(math.cos(query.anim_time * 1440+45) * 10,0,100)"]
+					}
+				},
+				"legpart2": {
+					"rotation": {
+						"vector": [0, 0, "-102.5+math.clamp(math.cos(query.anim_time * 1440+45) * 10,0,100)"]
+					}
+				},
+				"legend2": {
+					"rotation": {
+						"vector": [0, 0, -40]
+					}
+				},
+				"legroation3": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time * 1440-45) * 25", -50]
+					}
+				},
+				"legsegment3": {
+					"rotation": {
+						"vector": [0, 0, "102.5+math.clamp(math.cos(query.anim_time * 1440-45) * 10,0,100)"]
+					}
+				},
+				"legpart3": {
+					"rotation": {
+						"vector": [0, 0, "-102.5+math.clamp(math.cos(query.anim_time * 1440-45) * 10,0,100)"]
+					}
+				},
+				"legend3": {
+					"rotation": {
+						"vector": [0, 0, -40]
+					}
+				},
+				"legroation4": {
+					"rotation": {
+						"vector": [0, "math.sin(query.anim_time * 1440) * 25", 50]
+					}
+				},
+				"legsegment4": {
+					"rotation": {
+						"vector": [0, 0, "-102.5-math.clamp(math.cos(query.anim_time * 1440) * 10,0,100)"]
+					}
+				},
+				"legpart4": {
+					"rotation": {
+						"vector": [0, 0, "102.5-math.clamp(math.cos(query.anim_time * 1440) * 10,0,100)"]
+					}
+				},
+				"legend4": {
+					"rotation": {
+						"vector": [0, 0, 40]
+					}
+				},
+				"legroation5": {
+					"rotation": {
+						"vector": [0, "math.sin(query.anim_time * 1440+45) * 25", 50]
+					}
+				},
+				"legsegment5": {
+					"rotation": {
+						"vector": [0, 0, "-102.5-math.clamp(math.cos(query.anim_time * 1440+45) * 10,0,100)"]
+					}
+				},
+				"legpart5": {
+					"rotation": {
+						"vector": [0, 0, "102.5-math.clamp(math.cos(query.anim_time * 1440+45) * 10,0,100)"]
+					}
+				},
+				"legend5": {
+					"rotation": {
+						"vector": [0, 0, 40]
+					}
+				},
+				"legroation6": {
+					"rotation": {
+						"vector": [0, "math.sin(query.anim_time * 1440-45) * 25", 50]
+					}
+				},
+				"legsegment6": {
+					"rotation": {
+						"vector": [0, 0, "-102.5-math.clamp(math.cos(query.anim_time * 1440-45) * 10,0,100)"]
+					}
+				},
+				"legpart6": {
+					"rotation": {
+						"vector": [0, 0, "102.5-math.clamp(math.cos(query.anim_time * 1440-45) * 10,0,100)"]
+					}
+				},
+				"legend6": {
+					"rotation": {
+						"vector": [0, 0, 40]
+					}
+				}
+			}
+		},
+		"searer.attack": {
+			"animation_length": 0.5,
+			"bones": {
+				"body": {
+					"rotation": {
+						"0.0": {
+							"vector": [62.5, 0, 0]
+						},
+						"0.5": {
+							"vector": ["-17.5-math.sin(query.anim_time * 360)*5", 0, 0],
+							"easing": "easeOutBack"
+						}
+					}
+				}
+			}
+		}
+	}
+}

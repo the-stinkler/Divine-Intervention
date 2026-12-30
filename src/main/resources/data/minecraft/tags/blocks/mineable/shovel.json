@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "the_divine_intervention:ticking_devist_sand",
+    "the_divine_intervention:devist_sand",
+    "the_divine_intervention:ticking_afflicted_dirt",
+    "the_divine_intervention:afflicted_dirt"
+  ]
+}

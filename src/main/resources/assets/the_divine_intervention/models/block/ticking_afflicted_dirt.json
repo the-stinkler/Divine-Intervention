@@ -1,0 +1,11 @@
+{
+  "parent": "block/grass_block",
+  "textures": {
+    "bottom": "the_divine_intervention:block/afflicted_stone",
+    "top": "the_divine_intervention:block/afflicted_dirt_top",
+    "side": "the_divine_intervention:block/afflicted_dirt_side",
+    "overlay": "the_divine_intervention:block/afflicted_dirt_side",
+    "particle": "the_divine_intervention:block/afflicted_stone"
+  },
+  "render_type": "cutout_mipped"
+}

@@ -1,0 +1,11 @@
+{
+  "_fv": 73,
+  "_type": "tab",
+  "definition": {
+    "name": "Divine Intervention: Extras",
+    "icon": {
+      "value": "CUSTOM:CheckerEntity"
+    },
+    "showSearch": false
+  }
+}

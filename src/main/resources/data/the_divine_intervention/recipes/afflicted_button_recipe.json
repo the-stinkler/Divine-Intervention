@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "the_divine_intervention:afflicted_planks"
+    }
+  ],
+  "result": {
+    "item": "the_divine_intervention:afflicted_button",
+    "count": 1
+  }
+}

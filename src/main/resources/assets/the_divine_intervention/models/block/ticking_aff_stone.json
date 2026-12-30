@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "the_divine_intervention:block/afflicted_stone",
+    "particle": "the_divine_intervention:block/afflicted_stone"
+  },
+  "render_type": "solid"
+}

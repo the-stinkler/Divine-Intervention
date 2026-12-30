@@ -1,0 +1,48 @@
+{
+  "_fv": 73,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "EQUIPMENT",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Ammonite"
+      },
+      {
+        "value": "CUSTOM:Ammonite"
+      },
+      {
+        "value": "CUSTOM:Ammonite"
+      },
+      {
+        "value": "CUSTOM:Ammonite"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Ammonite"
+      },
+      {
+        "value": "CUSTOM:Ammonite"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Ammonite"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:AmmonitanArmor.legs"
+    },
+    "name": "ammonitan_armor_leggings_recipe",
+    "namespace": "mod"
+  }
+}

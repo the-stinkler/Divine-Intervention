@@ -1,0 +1,128 @@
+{
+  "_fv": 73,
+  "_type": "attribute",
+  "definition": {
+    "name": "Megaversal",
+    "minValue": 0.0,
+    "maxValue": 1.0,
+    "defaultValue": 0.0,
+    "addToAllEntities": false,
+    "addToPlayers": false,
+    "entities": [
+      {
+        "value": "CUSTOM:AcidProjectile"
+      },
+      {
+        "value": "CUSTOM:AssimilatedChicken"
+      },
+      {
+        "value": "CUSTOM:AssimilatedCow"
+      },
+      {
+        "value": "CUSTOM:AssimilatedPig"
+      },
+      {
+        "value": "CUSTOM:AssimilatedSheep"
+      },
+      {
+        "value": "CUSTOM:Brute"
+      },
+      {
+        "value": "CUSTOM:Butcher"
+      },
+      {
+        "value": "CUSTOM:ClonedPhayrector"
+      },
+      {
+        "value": "CUSTOM:ClonedSacculite"
+      },
+      {
+        "value": "CUSTOM:DevistZombie"
+      },
+      {
+        "value": "CUSTOM:DisguisedChicken"
+      },
+      {
+        "value": "CUSTOM:DisguisedCow"
+      },
+      {
+        "value": "CUSTOM:DisguisedPig"
+      },
+      {
+        "value": "CUSTOM:DisguisedSheep"
+      },
+      {
+        "value": "CUSTOM:EGrenadier"
+      },
+      {
+        "value": "CUSTOM:EMedic"
+      },
+      {
+        "value": "CUSTOM:EScout"
+      },
+      {
+        "value": "CUSTOM:ETrooper"
+      },
+      {
+        "value": "CUSTOM:EggProjectile"
+      },
+      {
+        "value": "CUSTOM:ElectricProjectile"
+      },
+      {
+        "value": "CUSTOM:EnslavedPatroller"
+      },
+      {
+        "value": "CUSTOM:FlyingSacculite"
+      },
+      {
+        "value": "CUSTOM:GrenadeProjectile"
+      },
+      {
+        "value": "CUSTOM:Gunner"
+      },
+      {
+        "value": "CUSTOM:Hatcher"
+      },
+      {
+        "value": "CUSTOM:Larva"
+      },
+      {
+        "value": "CUSTOM:MegaversalChicken"
+      },
+      {
+        "value": "CUSTOM:MegaversalCow"
+      },
+      {
+        "value": "CUSTOM:MegaversalPig"
+      },
+      {
+        "value": "CUSTOM:MegaversalSheep"
+      },
+      {
+        "value": "CUSTOM:OrbProjectile"
+      },
+      {
+        "value": "CUSTOM:Overmind"
+      },
+      {
+        "value": "CUSTOM:PulseAmmoProjectile"
+      },
+      {
+        "value": "CUSTOM:ShockTrooper"
+      },
+      {
+        "value": "CUSTOM:Summoner"
+      },
+      {
+        "value": "CUSTOM:Murus"
+      },
+      {
+        "value": "CUSTOM:ClonedSearer"
+      },
+      {
+        "value": "CUSTOM:Woolhaven"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4038 @@
+{
+  "mod_elements": [
+    {
+      "name": "MegaversalPig",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megaversal_pig",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalPigEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalPigRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_pig_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "OtherwordlyEye",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "otherwordly_eye",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/OtherwordlyEyeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/otherwordly_eye.json"
+        ]
+      }
+    },
+    {
+      "name": "TheDivineIntervention",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "the_divine_intervention",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "AfflictedDirt",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_dirt",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_dirt.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_dirt.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_dirt.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_dirt.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedDirtBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Cultist",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cultist",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/CultistRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/CultistEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/cultist_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedStone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_stone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_stone.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_stone.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_stone.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedStoneBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stone.json"
+        ]
+      }
+    },
+    {
+      "name": "DisguisedPig",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disguised_pig",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/disguised_pig_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedPigRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedPigEntity.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_pig_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "InfectionMob",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "infection_mob",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/InfectionMobProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AfflictedPlains",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_plains",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/worldgen/placed_feature/afflicted_plains_tree.json",
+          "src/main/resources/data/the_divine_intervention/worldgen/biome/afflicted_plains.json",
+          "src/main/resources/data/the_divine_intervention/worldgen/configured_feature/afflicted_plains_tree.json"
+        ]
+      }
+    },
+    {
+      "name": "Ammonite",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonite",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmoniteItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonite.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmoniteOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonite_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/blockstates/ammonite_ore.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AmmoniteOreBlock.java",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ammonite_ore.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonite_ore.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/ammonite_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "TitaniumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "titanium_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/TitaniumIngotItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/titanium_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_pickaxe.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanPickaxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanAxeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_axe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanSwordItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanShovelItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_shovel.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_hoe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanHoeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_hoe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_pickaxe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_axe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_sword_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_shovel_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_hoe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_boots.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_leggings.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_chestplate.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_helmet.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanArmorItem.java"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanArmorHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_armor_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_armor_helmet_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_armor_chestplate_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_armor_leggings_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AmmonitanArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ammonitan_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/ammonitan_armor_boots_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumPickaxeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_pickaxe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_axe.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumAxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_sword.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumSwordItem.java"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumShovelItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_shovel.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_hoe.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumHoeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_pickaxe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_axe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_sword_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_shovel_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_hoe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_helmet.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumArmorItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_chestplate.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_boots.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_leggings.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumArmorHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_armor_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_armor_helmet_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_armor_chestplate_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_armor_leggings_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_armor_boots_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Forgetmenot",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forgetmenot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/forgetmenot.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/forgetmenot.json",
+          "src/main/resources/data/the_divine_intervention/worldgen/configured_feature/forgetmenot.json",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/forgetmenot_biome_modifier.json",
+          "src/main/resources/data/the_divine_intervention/worldgen/placed_feature/forgetmenot.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/forgetmenot.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/ForgetmenotBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/forgetmenot.json"
+        ]
+      }
+    },
+    {
+      "name": "TitaniumOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "titanium_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/blockstates/titanium_ore.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/TitaniumOreBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/titanium_ore.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/titanium_ore.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/titanium_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "MegatitaniumRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megatitanium_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/megatitanium_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "ClonedSacculite",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cloned_sacculite",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/ClonedSacculiteEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/cloned_sacculite_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedSacculiteRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "ClonedSacculitePlaybackCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cloned_sacculite_playback_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/ClonedSacculitePlaybackConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AfflictedWood",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_wood",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_wood.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedWoodBlock.java",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_wood.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_wood.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_wood.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedLog",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_log",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_log.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_log.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_log.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_log.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedLogBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedPlanks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_planks",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedPlanksBlock.java",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_planks.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_planks.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_planks.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_planks.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedLeaves",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_leaves",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_leaves.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_leaves.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_leaves.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_leaves.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedLeavesBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stairs_outer.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_stairs.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_stairs.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_stairs.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stairs.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedStairsBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stairs_inner.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_slab.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_slab.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedSlabBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_slab_top.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_slab.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_slab.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_slab_full.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedFence",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_fence",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_post.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_fence.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_inventory.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_fence.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedFenceBlock.java",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_fence.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedFenceGate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_fence_gate",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_fence_gate.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_fence_gate.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_open.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_fence_gate.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_wall_open.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_wall.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedFenceGateBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedPressurePlate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_pressure_plate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_pressure_plate.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_pressure_plate_down.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_pressure_plate.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedPressurePlateBlock.java",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_pressure_plate.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_pressure_plate.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedButton",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_button",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button_inventory.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button_pressed.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_button.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_button.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_button.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedButtonBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedWoodRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_wood_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_wood_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedPlanksLogRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_planks_log_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_planks_log_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedPlanksWoodRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_planks_wood_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_planks_wood_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedStairsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_stairs_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_stairs_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedSlabRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_slab_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_slab_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedFenceRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_fence_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_fence_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedFenceGateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_fence_gate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_fence_gate_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedPressurePlateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_pressure_plate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_pressure_plate_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedButtonRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_button_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_button_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AfflictedStickRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "afflicted_stick_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/afflicted_stick_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "FleshBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flesh_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/block/FleshBlockBlock.java",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/flesh_block.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/flesh_block.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/flesh_block.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/flesh_block.json"
+        ]
+      }
+    },
+    {
+      "name": "TheTakeover",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "the_takeover",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/advancements/the_takeover.json"
+        ]
+      }
+    },
+    {
+      "name": "TickingAfflictedDirt",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ticking_afflicted_dirt",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_afflicted_dirt.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ticking_afflicted_dirt.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_afflicted_dirt.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/ticking_afflicted_dirt.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/TickingAfflictedDirtBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "TickingAffStone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ticking_aff_stone",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_aff_stone.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/ticking_aff_stone.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/TickingAffStoneBlock.java",
+          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_aff_stone.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ticking_aff_stone.json"
+        ]
+      }
+    },
+    {
+      "name": "TickingFleshBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ticking_flesh_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/block/ticking_flesh_block.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_flesh_block.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/TickingFleshBlockBlock.java",
+          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_flesh_block.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ticking_flesh_block.json"
+        ]
+      }
+    },
+    {
+      "name": "DevistSand",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "devist_sand",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/blockstates/devist_sand.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/DevistSandBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/devist_sand.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/devist_sand.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/devist_sand.json"
+        ]
+      }
+    },
+    {
+      "name": "TickingDevistSand",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ticking_devist_sand",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/block/TickingDevistSandBlock.java",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_devist_sand.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/ticking_devist_sand.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_devist_sand.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/ticking_devist_sand.json"
+        ]
+      }
+    },
+    {
+      "name": "FlyingSacculite",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_sacculite",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/FlyingSacculiteRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/flying_sacculite_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/FlyingSacculiteEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "ClonedSacculiteEntityDies",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cloned_sacculite_entity_dies",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/ClonedSacculiteEntityDiesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BiomeInfest",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "biome_infest",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/BiomeInfestProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PhaseConfigRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phase_config_rightclicked_on_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PhaseConfigRightclickedOnBlockProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PhaseConfig",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phase_config",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/phase_config.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/PhaseConfigItem.java"
+        ]
+      }
+    },
+    {
+      "name": "SkinwalkerPigReveal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "skinwalker_pig_reveal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/SkinwalkerPigRevealProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DevistZombie",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "devist_zombie",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/devist_zombie_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DevistZombieRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/DevistZombieEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "SummonerGimick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "summoner_gimick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/SummonerGimickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Summoner",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "summoner",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/summoner_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/SummonerEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/SummonerRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "BruteLaunch",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brute_launch",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/BruteLaunchProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Brute",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brute",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/brute_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/BruteRenderer.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/brute_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/BruteEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "MegaversalCow",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megaversal_cow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalCowEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalCowRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_cow_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "DisguisedCow",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disguised_cow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedCowRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedCowEntity.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_cow_biome_modifier.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/disguised_cow_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Corrosion",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corrosion",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/potion/CorrosionMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Blessing",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blessing",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/potion/BlessingMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Larva",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "larva",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/larva_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/LarvaRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/LarvaEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/larva_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "HatcherHatch",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hatcher_hatch",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/HatcherHatchProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HatcherExplode",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hatcher_explode",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/HatcherExplodeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Hatcher",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hatcher",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/HatcherRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/hatcher_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/HatcherEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "CelularSymbiosis",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "celular_symbiosis",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/potion/CelularSymbiosisMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "MegaTEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mega_t_effect",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/MegaTEffectProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Phases",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phases",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PhasesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Megaversal",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megaversal",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "EternalEye",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eternal_eye",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Devist",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "devist",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/damage_type/devist.json"
+        ]
+      }
+    },
+    {
+      "name": "GrowingInfection",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "growing_infection",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/GrowingInfectionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GrewDeath",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grew_death",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/GrewDeathProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Growing",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "growing",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/potion/GrowingMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Evolution",
+      "type": "potion",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "evolution",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "BlueOrb",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blue_orb",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/BlueOrbItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/blue_orb.json"
+        ]
+      }
+    },
+    {
+      "name": "OrbProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "orb_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/OrbProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "PulseAmmo",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pulse_ammo",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/pulse_ammo.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/PulseAmmoItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PulseAmmoProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pulse_ammo_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/PulseAmmoProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "ETrooper",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "e_trooper",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ETrooperRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/e_trooper_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/ETrooperEntity.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_trooper_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "ClonedPhayrector",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cloned_phayrector",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/cloned_phayrector_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedPhayrectorRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/ClonedPhayrectorEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/cloned_phayrector_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "PhayrectorEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phayrector_effect",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PhayrectorEffectProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PulseGun",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pulse_gun",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/PulseGunItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/pulse_gun.json"
+        ]
+      }
+    },
+    {
+      "name": "PulseGunCanUseRangedItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pulse_gun_can_use_ranged_item",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PulseGunCanUseRangedItemProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PulseGunAmmoDeduction",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pulse_gun_ammo_deduction",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PulseGunAmmoDeductionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PatrollerSpecial",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "patroller_special",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PatrollerSpecialProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SurvivalPatroller",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "survival_patroller",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/SurvivalPatrollerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "EnslavedPatroller",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enslaved_patroller",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/EnslavedPatrollerEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EnslavedPatrollerRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/enslaved_patroller_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/EnslavedPatrollerModel.java"
+        ]
+      }
+    },
+    {
+      "name": "EScout",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "e_scout",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_scout_biome_modifier.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/e_scout_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/EScoutEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EScoutRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "CorrosionOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corrosion_on_effect_active_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/CorrosionOnEffectActiveTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "EggProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "egg_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/EggProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "DisguisedChicken",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disguised_chicken",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_chicken_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedChickenRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/disguised_chicken_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedChickenEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "CultistHideout",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cultist_hideout",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/worldgen/template_pool/cultist_hideout.json",
+          "src/main/resources/data/the_divine_intervention/worldgen/structure/cultist_hideout.json",
+          "src/main/resources/data/the_divine_intervention/worldgen/structure_set/cultist_hideout.json"
+        ]
+      }
+    },
+    {
+      "name": "InvasionToggle",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "invasion_toggle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/InvasionToggleProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Transmitter",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transmitter",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/transmitter.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/TransmitterItem.java"
+        ]
+      }
+    },
+    {
+      "name": "TransmitterRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transmitter_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/transmitter_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "ForgetDye",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forget_dye",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/recipes/forget_dye.json"
+        ]
+      }
+    },
+    {
+      "name": "DisguisedSheep",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disguised_sheep",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/DisguisedSheepEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/DisguisedSheepRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/disguised_sheep_spawn_egg.json",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/disguised_sheep_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "DisguisedCowReveal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disguised_cow_reveal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/DisguisedCowRevealProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PurityEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "purity_effect",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PurityEffectProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Purity",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "purity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/potion/PurityMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "AddPurity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "add_purity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/AddPurityProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "MegaversalSheep",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megaversal_sheep",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_sheep_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalSheepEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalSheepRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "MegaversalChicken",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "megaversal_chicken",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/MegaversalChickenEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megaversal_chicken_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MegaversalChickenRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "DisguisedChickenReveal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disguised_chicken_reveal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/DisguisedChickenRevealProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DevistVines",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "devist_vines",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/block/devist_vines.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/devist_vines.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/devist_vines.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/devist_vines.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/DevistVinesBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Phase1Spawn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phase_1_spawn",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/Phase1SpawnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DisguisedSheepReveal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disguised_sheep_reveal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/DisguisedSheepRevealProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AnimalsLarvaeSpawn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "animals_larvae_spawn",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/AnimalsLarvaeSpawnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AssimilatedPig",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assimilated_pig",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedPigEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/AssimilatedPigModel.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedPigRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_pig_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "SkinwalkerRevealedSpawn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "skinwalker_revealed_spawn",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/SkinwalkerRevealedSpawnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Gunner",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gunner",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/GunnerEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/GunnerModel.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/gunner_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/GunnerRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "Purification",
+      "type": "potion",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "purification",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "AcidCharge",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "acid_charge",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/acid_charge.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/AcidChargeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "CorrodedApply",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corroded_apply",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/CorrodedApplyProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AcidProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "acid_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/AcidProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "AssimilatedChicken",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assimilated_chicken",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedChickenEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_chicken_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedChickenRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "EnslavedPatrollerDeath",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enslaved_patroller_death",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/EnslavedPatrollerDeathProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AssimilatedCow",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assimilated_cow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedCowRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedCowEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_cow_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "AssimilatedSheep",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assimilated_sheep",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/assimilated_sheep_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/AssimilatedSheepEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/AssimilatedSheepRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "INVASIONINFORightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "invasioninfo_rightclicked",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/INVASIONINFORightclickedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "INVASIONINFO",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "invasioninfo",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/INVASIONINFOItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/invasioninfo.json"
+        ]
+      }
+    },
+    {
+      "name": "CheckerEntityRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "checker_entity_rightclicked",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/CheckerEntityRightclickedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CheckerEntity",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "checker_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/CheckerEntityItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/checker_entity.json"
+        ]
+      }
+    },
+    {
+      "name": "ElectricCharge",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electric_charge",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/item/ElectricChargeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/electric_charge.json"
+        ]
+      }
+    },
+    {
+      "name": "ElectrifiedDamage",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electrified_damage",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/ElectrifiedDamageProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Electrified",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electrified",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/potion/ElectrifiedMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "ApplyElectric",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apply_electric",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/ApplyElectricProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ElectricProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electric_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/ElectricProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "ShockTrooper",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shock_trooper",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/shock_trooper_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ShockTrooperRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/ShockTrooperEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/ShockTrooperModel.java"
+        ]
+      }
+    },
+    {
+      "name": "EvolvedSpawning",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "evolved_spawning",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/EvolvedSpawningProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bleed",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bleed",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/damage_type/bleed.json"
+        ]
+      }
+    },
+    {
+      "name": "BleedingEff",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bleeding_eff",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/BleedingEffProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bleeding",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bleeding",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/potion/BleedingMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "ButcherHurt",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "butcher_hurt",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/ButcherHurtProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Butcher",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "butcher",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/ButcherModel.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/butcher_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ButcherRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/ButcherEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Grenade",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grenade",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/grenade.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/GrenadeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "GrenadeProjectileProjectileHitsLivingEntity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grenade_projectile_projectile_hits_living_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/GrenadeProjectileProjectileHitsLivingEntityProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GrenadeProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grenade_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/GrenadeProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "GrenadeRangedItemShootsProjectile",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grenade_ranged_item_shoots_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/GrenadeRangedItemShootsProjectileProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "EGrenadier",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "e_grenadier",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/e_grenadier_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EGrenadierRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/EGrenadierEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "GranadeFinalBlow",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "granade_final_blow",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/GranadeFinalBlowProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "EMedic",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "e_medic",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/EMedicRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/EMedicEntity.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/e_medic_biome_modifier.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/e_medic_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Phase3UpSpawn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phase_3_up_spawn",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/Phase3UpSpawnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OvermindSpread",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overmind_spread",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/OvermindSpreadProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Overmind",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overmind",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/overmind_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/OvermindRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/OvermindEntity.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/overmind_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "OvermindSummon",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overmind_summon",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/OvermindSummonProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "OvermindTimer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overmind_timer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/OvermindTimerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Murus",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "murus",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/MurusEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/MurusRenderer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/murus_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/MurusModel.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/murus_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "ELootTable",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "e_loot_table",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/loot_tables/entities/e_trooper.json"
+        ]
+      }
+    },
+    {
+      "name": "MedicHeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "medic_heal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/MedicHealProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ConvertedETrooper",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "converted_e_trooper",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/converted_e_trooper_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ConvertedETrooperRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/ConvertedETrooperModel.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/ConvertedETrooperEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "DIExtras",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "di_extras",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "PhayTarget",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phay_target",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/PhayTargetProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ClonedSearerKamikaze",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cloned_searer_kamikaze",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/ClonedSearerKamikazeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ClonedSearer",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cloned_searer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/ClonedSearerModel.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/cloned_searer_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/layer/ClonedSearerLayer.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/cloned_searer_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/ClonedSearerEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/ClonedSearerRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "Woolhaven",
+      "type": "animatedentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "woolhaven",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/WoolhavenModel.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/woolhaven_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/WoolhavenRenderer.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/WoolhavenEntity.java",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/woolhaven_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "Relations",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "relations",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/RelationsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bomber",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bomber",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/bomber_spawn_egg.json",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/bomber_biome_modifier.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/BomberEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/BomberRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "BiobombFunction",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "biobomb_function",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/BiobombFunctionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Biobomb",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "biobomb",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/biobomb_biome_modifier.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/biobomb_spawn_egg.json",
+          "src/main/java/net/mcreator/thedivineintervention/entity/BiobombEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/client/renderer/BiobombRenderer.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "InvasionActive",
+      "type": "logic",
+      "scope": "map",
+      "value": "false"
+    },
+    {
+      "name": "Points",
+      "type": "number",
+      "scope": "map",
+      "value": "0.0"
+    },
+    {
+      "name": "Phase",
+      "type": "number",
+      "scope": "map",
+      "value": "0.0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:mod:stone": [
+      "Blocks.STONE#0",
+      "Blocks.COBBLESTONE",
+      "Blocks.STONEBRICK#0",
+      "Blocks.STONEBRICK#1",
+      "Blocks.MONSTER_EGG#0",
+      "Blocks.MONSTER_EGG#1",
+      "Blocks.MONSTER_EGG#2",
+      "Blocks.MONSTER_EGG#3",
+      "Blocks.MONSTER_EGG#4",
+      "Blocks.MONSTER_EGG#5",
+      "Blocks.DEEPSLATE",
+      "Blocks.COBBLED_DEEPSLATE",
+      "Blocks.MONSTER_EGG#6"
+    ],
+    "BLOCKS:mod:blacklist": [
+      "Blocks.WARPED_PLANKS",
+      "Blocks.WARPED_STEM",
+      "Blocks.STRIPPED_WARPED_STEM",
+      "Blocks.WARPED_HYPHAE",
+      "Blocks.STRIPPED_WARPED_HYPHAE",
+      "Blocks.WARPED_FUNGUS",
+      "Blocks.WARPED_WART_BLOCK",
+      "Blocks.WARPED_STAIRS",
+      "Blocks.WARPED_SIGN",
+      "Blocks.WARPED_WALL_SIGN",
+      "Blocks.WARPED_HANGING_SIGN",
+      "Blocks.WARPED_WALL_HANGING_SIGN",
+      "Blocks.WARPED_DOOR",
+      "Blocks.WARPED_TRAPDOOR",
+      "Blocks.WARPED_BUTTON",
+      "Blocks.WARPED_PRESSURE_PLATE",
+      "Blocks.WARPED_FENCE",
+      "Blocks.WARPED_FENCE_GATE",
+      "Blocks.WARPED_NYLIUM",
+      "Blocks.WARPED_SLAB",
+      "Blocks.POTTED_WARPED_FUNGUS",
+      "Blocks.POTTED_WARPED_ROOTS",
+      "Blocks.WARPED_ROOTS",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_STEM",
+      "Blocks.STRIPPED_CRIMSON_STEM",
+      "Blocks.CRIMSON_HYPHAE",
+      "Blocks.STRIPPED_CRIMSON_HYPHAE",
+      "Blocks.CRIMSON_FUNGUS",
+      "Blocks.CRIMSON_STAIRS",
+      "Blocks.CRIMSON_SIGN",
+      "Blocks.CRIMSON_WALL_SIGN",
+      "Blocks.CRIMSON_HANGING_SIGN",
+      "Blocks.CRIMSON_WALL_HANGING_SIGN",
+      "Blocks.CRIMSON_DOOR",
+      "Blocks.CRIMSON_TRAPDOOR",
+      "Blocks.CRIMSON_BUTTON",
+      "Blocks.CRIMSON_PRESSURE_PLATE",
+      "Blocks.CRIMSON_FENCE",
+      "Blocks.CRIMSON_FENCE_GATE",
+      "Blocks.CRIMSON_NYLIUM",
+      "Blocks.CRIMSON_SLAB",
+      "Blocks.POTTED_CRIMSON_FUNGUS",
+      "Blocks.POTTED_CRIMSON_ROOTS",
+      "Blocks.CRIMSON_ROOTS",
+      "Blocks.MOSS_BLOCK",
+      "Blocks.MOSS_CARPET",
+      "Blocks.SCULK_SENSOR",
+      "Blocks.CALIBRATED_SCULK_SENSOR",
+      "Blocks.SCULK",
+      "Blocks.SCULK_CATALYST",
+      "Blocks.SCULK_VEIN",
+      "Blocks.SCULK_SHRIEKER",
+      "Blocks.BARRIER",
+      "Blocks.STRUCTURE_VOID",
+      "Blocks.STRUCTURE_BLOCK",
+      "Blocks.STRUCTURE_BLOCK#1",
+      "Blocks.STRUCTURE_BLOCK#2",
+      "Blocks.STRUCTURE_BLOCK#3",
+      "Blocks.STRUCTURE_BLOCK#4",
+      "Blocks.JIGSAW",
+      "Blocks.COMMAND_BLOCK",
+      "Blocks.REPEATING_COMMAND_BLOCK",
+      "Blocks.CHAIN_COMMAND_BLOCK",
+      "Blocks.BEDROCK",
+      "Blocks.END_PORTAL",
+      "Blocks.END_PORTAL_FRAME",
+      "Blocks.END_GATEWAY",
+      "Blocks.PORTAL",
+      "CUSTOM:AfflictedDirt",
+      "CUSTOM:AfflictedStone",
+      "CUSTOM:AmmoniteOre",
+      "CUSTOM:Forgetmenot",
+      "CUSTOM:TitaniumOre",
+      "CUSTOM:AfflictedWood",
+      "CUSTOM:AfflictedLog",
+      "CUSTOM:AfflictedPlanks",
+      "CUSTOM:AfflictedLeaves",
+      "CUSTOM:AfflictedStairs",
+      "CUSTOM:AfflictedSlab",
+      "CUSTOM:AfflictedFence",
+      "CUSTOM:AfflictedFenceGate",
+      "CUSTOM:AfflictedPressurePlate",
+      "CUSTOM:AfflictedButton",
+      "CUSTOM:FleshBlock",
+      "CUSTOM:TickingAfflictedDirt",
+      "CUSTOM:TickingAffStone",
+      "CUSTOM:TickingFleshBlock",
+      "CUSTOM:DevistSand",
+      "CUSTOM:TickingDevistSand"
+    ],
+    "BLOCKS:mod:rare_ore": [
+      "Blocks.DEEPSLATE_COAL_ORE",
+      "Blocks.DEEPSLATE_IRON_ORE",
+      "Blocks.DEEPSLATE_REDSTONE_ORE",
+      "Blocks.DEEPSLATE_GOLD_ORE",
+      "Blocks.DEEPSLATE_LAPIS_ORE",
+      "Blocks.DEEPSLATE_DIAMOND_ORE",
+      "Blocks.DEEPSLATE_EMERALD_ORE",
+      "Blocks.DEEPSLATE_COPPER_ORE"
+    ],
+    "ENTITIES:mod:army": [
+      "CUSTOM:AcidProjectile",
+      "CUSTOM:AssimilatedChicken",
+      "CUSTOM:AssimilatedPig",
+      "CUSTOM:Brute",
+      "CUSTOM:ClonedPhayrector",
+      "CUSTOM:ClonedSacculite",
+      "CUSTOM:DevistZombie",
+      "CUSTOM:EScout",
+      "CUSTOM:ETrooper",
+      "CUSTOM:EggProjectile",
+      "CUSTOM:EnslavedPatroller",
+      "CUSTOM:FlyingSacculite",
+      "CUSTOM:Gunner",
+      "CUSTOM:Hatcher",
+      "CUSTOM:Larva",
+      "CUSTOM:MegaversalChicken",
+      "CUSTOM:MegaversalCow",
+      "CUSTOM:MegaversalPig",
+      "CUSTOM:MegaversalSheep",
+      "CUSTOM:OrbProjectile",
+      "CUSTOM:PulseAmmoProjectile",
+      "CUSTOM:Summoner",
+      "CUSTOM:ShockTrooper",
+      "CUSTOM:ElectricProjectile",
+      "CUSTOM:GrenadeProjectile",
+      "CUSTOM:EGrenadier",
+      "CUSTOM:Butcher",
+      "CUSTOM:Overmind",
+      "CUSTOM:EMedic",
+      "CUSTOM:AssimilatedCow",
+      "CUSTOM:AssimilatedSheep",
+      "CUSTOM:Murus",
+      "CUSTOM:ClonedSearer",
+      "CUSTOM:Woolhaven"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:MegatitaniumHoe",
+      "~CUSTOM:AmmonitanHoe"
+    ],
+    "BLOCKS:mod:logs": [
+      "Blocks.LOG#0",
+      "Blocks.LOG#1",
+      "Blocks.LOG#2",
+      "Blocks.LOG#3",
+      "Blocks.LOG2#0",
+      "Blocks.LOG2#1",
+      "Blocks.MANGROVE_LOG",
+      "Blocks.CHERRY_LOG",
+      "Blocks.STRIPPED_OAK_LOG",
+      "Blocks.STRIPPED_SPRUCE_LOG",
+      "Blocks.STRIPPED_BIRCH_LOG",
+      "Blocks.STRIPPED_JUNGLE_LOG",
+      "Blocks.STRIPPED_ACACIA_LOG",
+      "Blocks.STRIPPED_DARK_OAK_LOG",
+      "Blocks.STRIPPED_MANGROVE_LOG",
+      "Blocks.STRIPPED_CHERRY_LOG"
+    ],
+    "BLOCKS:minecraft:leaves": [
+      "~CUSTOM:AfflictedLeaves"
+    ],
+    "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:AfflictedSlab"
+    ],
+    "BLOCKS:minecraft:needs_stone_tool": [
+      "~CUSTOM:TickingAffStone",
+      "~CUSTOM:AfflictedStone"
+    ],
+    "BLOCKS:mod:walls": [
+      "Blocks.GRANITE_WALL",
+      "Blocks.DIORITE_WALL",
+      "Blocks.ANDESITE_WALL",
+      "Blocks.COBBLED_DEEPSLATE_WALL",
+      "Blocks.POLISHED_DEEPSLATE_WALL",
+      "Blocks.DEEPSLATE_TILE_WALL",
+      "Blocks.DEEPSLATE_BRICK_WALL",
+      "Blocks.MUD_BRICK_WALL",
+      "Blocks.BLACKSTONE_WALL",
+      "Blocks.POLISHED_BLACKSTONE_BRICK_WALL",
+      "Blocks.POLISHED_BLACKSTONE_WALL",
+      "Blocks.SANDSTONE_WALL",
+      "Blocks.RED_SANDSTONE_WALL",
+      "Blocks.BRICK_WALL"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:MegatitaniumAxe",
+      "~CUSTOM:AmmonitanAxe"
+    ],
+    "BLOCKS:minecraft:stairs": [
+      "~CUSTOM:AfflictedStairs"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:MegatitaniumSword",
+      "~CUSTOM:AmmonitanSword"
+    ],
+    "BLOCKS:mod:glass": [
+      "Blocks.GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.STAINED_GLASS#0",
+      "Blocks.STAINED_GLASS#1",
+      "Blocks.STAINED_GLASS#2",
+      "Blocks.STAINED_GLASS#3",
+      "Blocks.STAINED_GLASS#4",
+      "Blocks.STAINED_GLASS#5",
+      "Blocks.STAINED_GLASS#6",
+      "Blocks.STAINED_GLASS#7",
+      "Blocks.STAINED_GLASS#8",
+      "Blocks.STAINED_GLASS#9",
+      "Blocks.STAINED_GLASS#10",
+      "Blocks.STAINED_GLASS#11",
+      "Blocks.STAINED_GLASS#12",
+      "Blocks.STAINED_GLASS#13",
+      "Blocks.STAINED_GLASS#14",
+      "Blocks.STAINED_GLASS#15",
+      "Blocks.GLASS_PANE",
+      "Blocks.STAINED_GLASS_PANE#0",
+      "Blocks.STAINED_GLASS_PANE#1",
+      "Blocks.STAINED_GLASS_PANE#2",
+      "Blocks.STAINED_GLASS_PANE#3",
+      "Blocks.STAINED_GLASS_PANE#4",
+      "Blocks.STAINED_GLASS_PANE#5",
+      "Blocks.STAINED_GLASS_PANE#6",
+      "Blocks.STAINED_GLASS_PANE#7",
+      "Blocks.STAINED_GLASS_PANE#8",
+      "Blocks.STAINED_GLASS_PANE#9",
+      "Blocks.STAINED_GLASS_PANE#10",
+      "Blocks.STAINED_GLASS_PANE#11",
+      "Blocks.STAINED_GLASS_PANE#12",
+      "Blocks.STAINED_GLASS_PANE#13",
+      "Blocks.STAINED_GLASS_PANE#14",
+      "Blocks.STAINED_GLASS_PANE#15"
+    ],
+    "ENTITIES:mod:no_target": [
+      "EntityBat",
+      "EntityAreaEffectCloud",
+      "EntityArmorStand",
+      "EntityArrow",
+      "EntityBlockDisplay",
+      "EntityBoat",
+      "EntityChestBoat",
+      "EntityBreezeWindCharge",
+      "EntityDragonFireball",
+      "EntityEgg",
+      "EntityEnderCrystal",
+      "EntityEvokerFangs",
+      "EntityExpBottle",
+      "EntityXPOrb",
+      "EntityEnderEye",
+      "EntityFallingBlock",
+      "EntityFireball",
+      "EntityFireworkRocket",
+      "EntityGlowItemFrame",
+      "EntityInteraction",
+      "EntityIronGolem",
+      "EntityItem",
+      "EntityItemDisplay",
+      "EntityItemFrame",
+      "EntityLeashKnot",
+      "EntityLightningBolt",
+      "EntityLlamaSpit",
+      "EntityMarker",
+      "EntityMinecart",
+      "EntityMinecartChest",
+      "EntityMinecartCommandBlock",
+      "EntityMinecartFurnace",
+      "EntityMinecartHopper",
+      "EntityMinecartMobSpawner",
+      "EntityMinecartTNT",
+      "EntityOminousItemSpawner",
+      "EntityPainting",
+      "EntityShulkerBullet",
+      "EntitySmallFireball",
+      "EntitySpectralArrow",
+      "EntityTextDisplay",
+      "EntityTNTPrimed",
+      "EntityTrident",
+      "EntityWindCharge",
+      "EntityWitherSkull"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CUSTOM:AmmoniteOre"
+    ],
+    "ENTITIES:mod:fodder": [
+      "CUSTOM:AssimilatedChicken",
+      "CUSTOM:AssimilatedCow",
+      "CUSTOM:AssimilatedPig",
+      "CUSTOM:AssimilatedSheep",
+      "CUSTOM:Brute",
+      "CUSTOM:ClonedPhayrector",
+      "CUSTOM:ClonedSacculite",
+      "CUSTOM:DevistZombie",
+      "CUSTOM:Gunner",
+      "CUSTOM:Hatcher",
+      "CUSTOM:Summoner"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:MegatitaniumPickaxe",
+      "~CUSTOM:AmmonitanPickaxe"
+    ],
+    "BLOCKS:mod:sediment": [
+      "Blocks.SAND#0",
+      "Blocks.SAND#1",
+      "Blocks.SOUL_SAND",
+      "Blocks.GRAVEL",
+      "Blocks.SUSPICIOUS_GRAVEL",
+      "Blocks.SUSPICIOUS_SAND"
+    ],
+    "ENTITIES:mod:devism": [
+      "CUSTOM:ClonedPhayrector",
+      "CUSTOM:DevistZombie"
+    ],
+    "ENTITIES:mod:skinwalkers": [
+      "CUSTOM:DisguisedChicken",
+      "CUSTOM:DisguisedCow",
+      "CUSTOM:DisguisedPig",
+      "CUSTOM:DisguisedSheep"
+    ],
+    "BLOCKS:mod:stairs": [
+      "Blocks.NORMAL_STONE_STAIRS",
+      "Blocks.GRANITE_STAIRS",
+      "Blocks.POLISHED_GRANITE_STAIRS",
+      "Blocks.DIORITE_STAIRS",
+      "Blocks.POLISHED_DIORITE_STAIRS",
+      "Blocks.ANDESITE_STAIRS",
+      "Blocks.POLISHED_ANDESITE_STAIRS",
+      "Blocks.COBBLED_DEEPSLATE_STAIRS",
+      "Blocks.POLISHED_DEEPSLATE_STAIRS",
+      "Blocks.DEEPSLATE_TILE_STAIRS",
+      "Blocks.DEEPSLATE_BRICK_STAIRS",
+      "Blocks.MUD_BRICK_STAIRS",
+      "Blocks.MOSSY_COBBLESTONE_STAIRS",
+      "Blocks.BLACKSTONE_STAIRS",
+      "Blocks.POLISHED_BLACKSTONE_BRICK_STAIRS",
+      "Blocks.POLISHED_BLACKSTONE_STAIRS",
+      "Blocks.CUT_COPPER_STAIRS",
+      "Blocks.EXPOSED_CUT_COPPER_STAIRS",
+      "Blocks.WEATHERED_CUT_COPPER_STAIRS",
+      "Blocks.OXIDIZED_CUT_COPPER_STAIRS",
+      "Blocks.WAXED_CUT_COPPER_STAIRS",
+      "Blocks.WAXED_EXPOSED_CUT_COPPER_STAIRS",
+      "Blocks.WAXED_WEATHERED_CUT_COPPER_STAIRS",
+      "Blocks.WAXED_OXIDIZED_CUT_COPPER_STAIRS",
+      "Blocks.SMOOTH_QUARTZ_STAIRS",
+      "Blocks.SANDSTONE_STAIRS",
+      "Blocks.SMOOTH_SANDSTONE_STAIRS",
+      "Blocks.RED_SANDSTONE_STAIRS",
+      "Blocks.SMOOTH_RED_SANDSTONE_STAIRS",
+      "Blocks.OAK_STAIRS",
+      "Blocks.SPRUCE_STAIRS",
+      "Blocks.BIRCH_STAIRS",
+      "Blocks.JUNGLE_STAIRS",
+      "Blocks.ACACIA_STAIRS",
+      "Blocks.DARK_OAK_STAIRS",
+      "Blocks.MANGROVE_STAIRS",
+      "Blocks.CHERRY_STAIRS",
+      "Blocks.BAMBOO_STAIRS",
+      "Blocks.BAMBOO_MOSAIC_STAIRS",
+      "Blocks.STONE_STAIRS",
+      "Blocks.BRICK_STAIRS",
+      "Blocks.STONE_BRICK_STAIRS",
+      "Blocks.NETHER_BRICK_STAIRS",
+      "Blocks.QUARTZ_STAIRS",
+      "Blocks.PURPUR_STAIRS",
+      "Blocks.RED_NETHER_BRICK_STAIRS",
+      "Blocks.MOSSY_STONE_BRICK_STAIRS",
+      "Blocks.END_STONE_BRICK_STAIRS",
+      "Blocks.PRISMARINE_STAIRS",
+      "Blocks.PRISMARINE_BRICK_STAIRS",
+      "Blocks.DARK_PRISMARINE_STAIRS"
+    ],
+    "BLOCKS:mod:unbreakable": [
+      "Blocks.BEDROCK",
+      "Blocks.OBSIDIAN",
+      "Blocks.CRYING_OBSIDIAN"
+    ],
+    "BLOCKS:mod:soil": [
+      "Blocks.GRASS",
+      "Blocks.GRASS_PATH",
+      "Blocks.DIRT#0",
+      "Blocks.DIRT#1",
+      "Blocks.DIRT#2",
+      "Blocks.ROOTED_DIRT"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:TickingAffStone",
+      "~CUSTOM:AmmoniteOre",
+      "~CUSTOM:AfflictedStone"
+    ],
+    "BLOCKS:minecraft:mineable/axe": [
+      "~CUSTOM:AfflictedPlanks",
+      "~CUSTOM:AfflictedLog",
+      "~CUSTOM:AfflictedWood"
+    ],
+    "BLOCKS:minecraft:fences": [
+      "~CUSTOM:AfflictedFence"
+    ],
+    "BLOCKS:minecraft:mineable/shovel": [
+      "~CUSTOM:TickingDevistSand",
+      "~CUSTOM:DevistSand",
+      "~CUSTOM:TickingAfflictedDirt",
+      "~CUSTOM:AfflictedDirt"
+    ],
+    "BLOCKS:mod:flesh": [
+      "Blocks.STONE#5",
+      "Blocks.ANDESITE_STAIRS",
+      "Blocks.ANDESITE_SLAB",
+      "Blocks.ANDESITE_WALL",
+      "Blocks.STONE#6",
+      "Blocks.POLISHED_ANDESITE_STAIRS",
+      "Blocks.POLISHED_ANDESITE_SLAB",
+      "Blocks.STONE#3",
+      "Blocks.DIORITE_STAIRS",
+      "Blocks.DIORITE_SLAB",
+      "Blocks.DIORITE_WALL",
+      "Blocks.STONE#4",
+      "Blocks.POLISHED_DIORITE_SLAB",
+      "Blocks.POLISHED_DIORITE_STAIRS",
+      "Blocks.TUFF"
+    ],
+    "ENTITIES:phayriosis:all": [
+      "CUSTOM:ConvertedETrooper"
+    ],
+    "BLOCKS:mod:ore": [
+      "Blocks.COAL_ORE",
+      "Blocks.IRON_ORE",
+      "Blocks.REDSTONE_ORE",
+      "Blocks.LIT_REDSTONE_ORE",
+      "Blocks.GOLD_ORE",
+      "Blocks.LAPIS_ORE",
+      "Blocks.DIAMOND_ORE",
+      "Blocks.EMERALD_ORE",
+      "Blocks.COPPER_ORE"
+    ],
+    "BLOCKS:mod:fence": [
+      "Blocks.OAK_FENCE",
+      "Blocks.SPRUCE_FENCE",
+      "Blocks.BIRCH_FENCE",
+      "Blocks.JUNGLE_FENCE",
+      "Blocks.ACACIA_FENCE",
+      "Blocks.DARK_OAK_FENCE",
+      "Blocks.MANGROVE_FENCE",
+      "Blocks.CHERRY_FENCE",
+      "Blocks.BAMBOO_FENCE",
+      "Blocks.OAK_FENCE_GATE",
+      "Blocks.SPRUCE_FENCE_GATE",
+      "Blocks.BIRCH_FENCE_GATE",
+      "Blocks.JUNGLE_FENCE_GATE",
+      "Blocks.ACACIA_FENCE_GATE",
+      "Blocks.DARK_OAK_FENCE_GATE",
+      "Blocks.MANGROVE_FENCE_GATE",
+      "Blocks.CHERRY_FENCE_GATE",
+      "Blocks.BAMBOO_FENCE_GATE",
+      "Blocks.NETHER_BRICK_FENCE"
+    ],
+    "BLOCKS:mod:plank": [
+      "Blocks.PLANKS#0",
+      "Blocks.PLANKS#1",
+      "Blocks.PLANKS#2",
+      "Blocks.PLANKS#3",
+      "Blocks.PLANKS#4",
+      "Blocks.PLANKS#5",
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.BAMBOO_PLANKS"
+    ],
+    "ENTITIES:mod:all": [
+      "CUSTOM:AcidProjectile",
+      "CUSTOM:AssimilatedChicken",
+      "CUSTOM:AssimilatedCow",
+      "CUSTOM:AssimilatedPig",
+      "CUSTOM:AssimilatedSheep",
+      "CUSTOM:Brute",
+      "CUSTOM:ClonedPhayrector",
+      "CUSTOM:ClonedSacculite",
+      "CUSTOM:Cultist",
+      "CUSTOM:DevistZombie",
+      "CUSTOM:DisguisedChicken",
+      "CUSTOM:DisguisedCow",
+      "CUSTOM:DisguisedPig",
+      "CUSTOM:DisguisedSheep",
+      "CUSTOM:EScout",
+      "CUSTOM:ETrooper",
+      "CUSTOM:EggProjectile",
+      "CUSTOM:EnslavedPatroller",
+      "CUSTOM:FlyingSacculite",
+      "CUSTOM:Gunner",
+      "CUSTOM:Hatcher",
+      "CUSTOM:Larva",
+      "CUSTOM:MegaversalChicken",
+      "CUSTOM:MegaversalCow",
+      "CUSTOM:MegaversalPig",
+      "CUSTOM:MegaversalSheep",
+      "CUSTOM:OrbProjectile",
+      "CUSTOM:PulseAmmoProjectile",
+      "CUSTOM:Summoner",
+      "CUSTOM:ShockTrooper",
+      "CUSTOM:EGrenadier",
+      "CUSTOM:GrenadeProjectile",
+      "CUSTOM:Butcher",
+      "CUSTOM:Overmind",
+      "CUSTOM:EMedic",
+      "CUSTOM:Murus",
+      "CUSTOM:ConvertedETrooper",
+      "CUSTOM:ClonedSearer",
+      "CUSTOM:Woolhaven"
+    ],
+    "BLOCKS:mod:slab": [
+      "Blocks.NORMAL_STONE_SLAB",
+      "Blocks.GRANITE_SLAB",
+      "Blocks.POLISHED_GRANITE_SLAB",
+      "Blocks.DIORITE_SLAB",
+      "Blocks.POLISHED_DIORITE_SLAB",
+      "Blocks.ANDESITE_SLAB",
+      "Blocks.POLISHED_ANDESITE_SLAB",
+      "Blocks.COBBLED_DEEPSLATE_SLAB",
+      "Blocks.POLISHED_DEEPSLATE_SLAB",
+      "Blocks.DEEPSLATE_TILE_SLAB",
+      "Blocks.DEEPSLATE_BRICK_SLAB",
+      "Blocks.MUD_BRICK_SLAB",
+      "Blocks.MOSSY_COBBLESTONE_SLAB",
+      "Blocks.BLACKSTONE_SLAB",
+      "Blocks.POLISHED_BLACKSTONE_BRICK_SLAB",
+      "Blocks.POLISHED_BLACKSTONE_SLAB",
+      "Blocks.CUT_COPPER_SLAB",
+      "Blocks.EXPOSED_CUT_COPPER_SLAB",
+      "Blocks.WEATHERED_CUT_COPPER_SLAB",
+      "Blocks.OXIDIZED_CUT_COPPER_SLAB",
+      "Blocks.WAXED_CUT_COPPER_SLAB",
+      "Blocks.WAXED_EXPOSED_CUT_COPPER_SLAB",
+      "Blocks.WAXED_WEATHERED_CUT_COPPER_SLAB",
+      "Blocks.WAXED_OXIDIZED_CUT_COPPER_SLAB",
+      "Blocks.SMOOTH_QUARTZ_SLAB",
+      "Blocks.SMOOTH_SANDSTONE_SLAB",
+      "Blocks.CUT_SANDSTONE_SLAB",
+      "Blocks.SMOOTH_RED_SANDSTONE_SLAB",
+      "Blocks.CUT_RED_SANDSTONE_SLAB",
+      "Blocks.RED_NETHER_BRICK_SLAB",
+      "Blocks.MOSSY_STONE_BRICK_SLAB",
+      "Blocks.END_STONE_BRICK_SLAB",
+      "Blocks.PURPUR_SLAB",
+      "Blocks.PURPUR_DOUBLE_SLAB",
+      "Blocks.WOODEN_SLAB#0",
+      "Blocks.WOODEN_SLAB#1",
+      "Blocks.WOODEN_SLAB#2",
+      "Blocks.WOODEN_SLAB#3",
+      "Blocks.WOODEN_SLAB#4",
+      "Blocks.WOODEN_SLAB#5",
+      "Blocks.CRIMSON_SLAB",
+      "Blocks.WARPED_SLAB",
+      "Blocks.MANGROVE_SLAB",
+      "Blocks.CHERRY_SLAB",
+      "Blocks.BAMBOO_SLAB",
+      "Blocks.BAMBOO_MOSAIC_SLAB",
+      "Blocks.STONE_SLAB#0",
+      "Blocks.STONE_SLAB#1",
+      "Blocks.STONE_SLAB#2",
+      "Blocks.STONE_SLAB#3",
+      "Blocks.STONE_SLAB#4",
+      "Blocks.STONE_SLAB#5",
+      "Blocks.STONE_SLAB#6",
+      "Blocks.STONE_SLAB#7",
+      "Blocks.STONE_SLAB2",
+      "Blocks.PRISMARINE_SLAB",
+      "Blocks.PRISMARINE_BRICK_SLAB",
+      "Blocks.DARK_PRISMARINE_SLAB"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:MegatitaniumShovel",
+      "~CUSTOM:AmmonitanShovel"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "effect.the_divine_intervention.growing": "Growing",
+      "item.the_divine_intervention.ammonitan_armor_helmet": "Ammonitan Helmet",
+      "item.the_divine_intervention.pulse_ammo.description_0": "Orbs of concentrated Will, used by Pulse Rifle as Ammo",
+      "block.the_divine_intervention.ticking_afflicted_dirt": "Afflicted Dirt (TICK)",
+      "entity.the_divine_intervention.megaversal_cow": "Megaversal Bovine",
+      "effect.the_divine_intervention.electrified": "Electrified",
+      "item.the_divine_intervention.invasioninfo": "Invasion Info",
+      "block.the_divine_intervention.flesh_block": "Living Flesh Block",
+      "entity.the_divine_intervention.megaversal_pig": "Megaversal Swine",
+      "item.the_divine_intervention.megaversal_cow_spawn_egg": "Megaversal Bovine Spawn Egg",
+      "item.minecraft.lingering_potion.effect.purification": "Lingering Potion of Purification",
+      "block.the_divine_intervention.ticking_aff_stone": "Afflicted Stone (TICK)",
+      "item.the_divine_intervention.ammonitan_axe": "Ammonitan Axe",
+      "item.minecraft.lingering_potion.effect.evolution": "Lingering Potion of Growing",
+      "entity.the_divine_intervention.converted_e_trooper": "Converted E-Trooper",
+      "item.the_divine_intervention.checker_entity": "Checker Entity",
+      "item.the_divine_intervention.assimilated_chicken_spawn_egg": "Assimilated Chicken Spawn Egg",
+      "item.the_divine_intervention.murus_spawn_egg": "Murus Spawn Egg",
+      "block.the_divine_intervention.afflicted_leaves": "Afflicted Leaves",
+      "item.the_divine_intervention.megaversal_chicken_spawn_egg": "Megaversal Avian Spawn Egg",
+      "item.the_divine_intervention.gunner_spawn_egg": "Gunner Spawn Egg",
+      "item.the_divine_intervention.woolhaven_spawn_egg": "Woolhaven Spawn Egg",
+      "block.the_divine_intervention.devist_vines": "Concentrated Devist Vines",
+      "entity.the_divine_intervention.cloned_searer": "Cloned Searer",
+      "entity.the_divine_intervention.assimilated_cow": "Assimilated Cow",
+      "entity.the_divine_intervention.woolhaven": "Woolhaven",
+      "entity.the_divine_intervention.bomber": "Bomber",
+      "entity.the_divine_intervention.devist_zombie": "Devist Zombie",
+      "item.the_divine_intervention.pulse_gun": "Pulse Rifle",
+      "item.the_divine_intervention.megatitanium_sword": "Megatitanium Sword",
+      "entity.the_divine_intervention.assimilated_pig": "Assimilated Pig",
+      "item_group.the_divine_intervention.the_divine_intervention": "The Divine Intervention",
+      "effect.the_divine_intervention.blessing": "Blessing",
+      "block.the_divine_intervention.ammonite_ore": "Ammonite Ore",
+      "item_group.the_divine_intervention.di_extras": "Divine Intervention: Extras",
+      "item.the_divine_intervention.shock_trooper_spawn_egg": "Shock Trooper Spawn Egg",
+      "block.the_divine_intervention.afflicted_fence": "Afflicted Fence",
+      "item.the_divine_intervention.disguised_sheep_spawn_egg": "Disguised Sheep Spawn Egg",
+      "block.the_divine_intervention.devist_sand": "Devist Sand (TICK)",
+      "advancements.the_takeover.title": "The Takeover",
+      "effect.the_divine_intervention.celular_symbiosis": "Cellular Symbiosis",
+      "item.the_divine_intervention.megatitanium_armor_leggings": "Megatitanium Leggings",
+      "item.the_divine_intervention.megatitanium_shovel": "Megatitanium Shovel",
+      "biome.the_divine_intervention.afflicted_plains": "Afflicted Overworld",
+      "item.minecraft.splash_potion.effect.purification": "Splash Potion of Purification",
+      "entity.the_divine_intervention.e_trooper": "E-Trooper",
+      "block.the_divine_intervention.ticking_devist_sand": "Devist Sand",
+      "item.the_divine_intervention.ammonitan_hoe": "Ammonitan Hoe",
+      "item.the_divine_intervention.larva_spawn_egg": "Bio-Larva Spawn Egg",
+      "block.the_divine_intervention.forgetmenot.description_0": "Monochromatic plants, seems to be staring at you",
+      "item.the_divine_intervention.overmind_spawn_egg": "Overmind Spawn Egg",
+      "entity.the_divine_intervention.cloned_sacculite": "Cloned Sacculite",
+      "death.attack.devist": "%1$s grew",
+      "item.minecraft.splash_potion.effect.evolution": "Splash Potion of Growing",
+      "item.the_divine_intervention.transmitter": "Otherworldy Transmitter",
+      "item.minecraft.potion.effect.purification": "Potion of Purification",
+      "entity.the_divine_intervention.hatcher": "Hatcher",
+      "entity.the_divine_intervention.enslaved_patroller": "Enslaved Patroller",
+      "item.the_divine_intervention.assimilated_sheep_spawn_egg": "Assimilated Sheep Spawn Egg",
+      "item.minecraft.potion.effect.evolution": "Potion of Growing",
+      "entity.the_divine_intervention.brute": "Brute",
+      "entity.the_divine_intervention.disguised_chicken": "Disguised Chicken",
+      "item.the_divine_intervention.blue_orb": "Plasma Orb",
+      "item.the_divine_intervention.e_grenadier_spawn_egg": "E-Grenadier Spawn Egg",
+      "item.the_divine_intervention.ammonitan_shovel": "Ammonitan Shovel",
+      "death.attack.devist.player": "%1$s grew whilst trying to escape %2$s",
+      "block.the_divine_intervention.afflicted_stairs": "Afflicted Stairs",
+      "entity.the_divine_intervention.megaversal_sheep": "Megaversal Ovine",
+      "item.the_divine_intervention.ammonitan_armor_boots": "Ammonitan Boots",
+      "item.the_divine_intervention.e_scout_spawn_egg": "E-Scout Spawn Egg",
+      "item.the_divine_intervention.assimilated_cow_spawn_egg": "Assimilated Cow Spawn Egg",
+      "entity.the_divine_intervention.gunner": "Gunner",
+      "block.the_divine_intervention.afflicted_button": "Afflicted Button",
+      "entity.the_divine_intervention.e_grenadier": "E-Grenadier",
+      "death.attack.bleed.item": "%1$s bled to death by %2$s using %3$s",
+      "advancements.the_takeover.descr": "You can\u0027t blame us. (Let the Megaverse start their invasion).",
+      "item.the_divine_intervention.cloned_sacculite_spawn_egg": "Cloned Sacculite Spawn Egg",
+      "entity.the_divine_intervention.e_medic": "E-Medic",
+      "item.the_divine_intervention.disguised_pig_spawn_egg": "Disguised Pig Spawn Egg",
+      "block.the_divine_intervention.ticking_flesh_block": "Living Flesh Block (TICK)",
+      "entity.the_divine_intervention.cultist": "Cultist",
+      "item.the_divine_intervention.ammonitan_armor_leggings": "Ammonitan Leggings",
+      "item.the_divine_intervention.megatitanium_armor_chestplate": "Megatitanium Chestplate",
+      "block.the_divine_intervention.afflicted_slab": "Afflicted Slab",
+      "entity.the_divine_intervention.assimilated_sheep": "Assimilated Sheep",
+      "item.the_divine_intervention.cloned_phayrector_spawn_egg": "Cloned Phayrector Spawn Egg",
+      "item.the_divine_intervention.flying_sacculite_spawn_egg": "Cloned Sacculite Spawn Egg",
+      "item.the_divine_intervention.electric_charge": "Electric Charge",
+      "block.the_divine_intervention.afflicted_stone": "Afflicted Stone",
+      "entity.the_divine_intervention.larva": "Bio-Larva",
+      "item.the_divine_intervention.ammonitan_armor_chestplate": "Ammonitan Chestplate",
+      "block.the_divine_intervention.afflicted_fence_gate": "Afflicted Fence Gate",
+      "item.the_divine_intervention.cultist_spawn_egg": "Cultist Spawn Egg",
+      "item.the_divine_intervention.ammonite": "Ammonite",
+      "entity.the_divine_intervention.biobomb": "Biobomb",
+      "item.the_divine_intervention.phase_config": "Dev Phase Config",
+      "item.the_divine_intervention.summoner_spawn_egg": "Summoner Spawn Egg",
+      "item.the_divine_intervention.biobomb_spawn_egg": "Biobomb Spawn Egg",
+      "entity.the_divine_intervention.flying_sacculite": "Cloned Sacculite",
+      "entity.the_divine_intervention.assimilated_chicken": "Assimilated Chicken",
+      "item.the_divine_intervention.megatitanium_armor_boots": "Megatitanium Boots",
+      "item.the_divine_intervention.cloned_searer_spawn_egg": "Cloned Searer Spawn Egg",
+      "item.the_divine_intervention.bomber_spawn_egg": "Bomber Spawn Egg",
+      "item.the_divine_intervention.ammonite.description_0": "A corrupted version of Amethyst",
+      "block.the_divine_intervention.afflicted_pressure_plate": "Afflicted Pressure Plate",
+      "item.the_divine_intervention.devist_zombie_spawn_egg": "Devist Zombie Spawn Egg",
+      "death.attack.bleed.player": "%1$s bled to death whilst trying to escape %2$s",
+      "block.the_divine_intervention.afflicted_dirt": "Afflicted Dirt",
+      "item.the_divine_intervention.ammonitan_pickaxe": "Ammonitan Pickaxe",
+      "item.the_divine_intervention.titanium_ingot.description_0": "A Corrupted version of Iron",
+      "item.the_divine_intervention.titanium_ingot": "Megatitanium Ingot",
+      "block.the_divine_intervention.titanium_ore": "Megatitanium Ore",
+      "entity.the_divine_intervention.disguised_sheep": "Disguised Sheep",
+      "item.the_divine_intervention.converted_e_trooper_spawn_egg": "Converted E-Trooper Spawn Egg",
+      "effect.the_divine_intervention.bleeding": "Bleeding",
+      "block.the_divine_intervention.afflicted_log": "Afflicted Log",
+      "item.the_divine_intervention.otherwordly_eye": "Otherwordly Eye",
+      "death.attack.bleed": "%1$s bled to death",
+      "item.the_divine_intervention.transmitter.description_0": "Sends a odd signal to somewhere, far beyond the stars.",
+      "item.the_divine_intervention.acid_charge": "Acid Charge",
+      "entity.the_divine_intervention.megaversal_chicken": "Megaversal Avian",
+      "item.the_divine_intervention.megatitanium_axe": "Megatitanium Axe",
+      "item.the_divine_intervention.megaversal_sheep_spawn_egg": "Megaversal Ovine Spawn Egg",
+      "entity.the_divine_intervention.shock_trooper": "Shock Trooper",
+      "item.the_divine_intervention.ammonitan_sword": "Ammonitan Sword",
+      "block.the_divine_intervention.afflicted_wood": "Afflicted Wood",
+      "item.the_divine_intervention.e_medic_spawn_egg": "E-Medic Spawn Egg",
+      "entity.the_divine_intervention.summoner": "Summoner",
+      "item.the_divine_intervention.megatitanium_hoe": "Megatitanium Hoe",
+      "item.the_divine_intervention.pulse_ammo": "Pulse Ammo",
+      "entity.the_divine_intervention.murus": "Murus",
+      "item.the_divine_intervention.hatcher_spawn_egg": "Hatcher Spawn Egg",
+      "item.the_divine_intervention.brute_spawn_egg": "Brute Spawn Egg",
+      "item.the_divine_intervention.checker_entity.description_0": "Shows all Divine Intervention entities.",
+      "item.the_divine_intervention.e_trooper_spawn_egg": "E-Trooper Spawn Egg",
+      "item.the_divine_intervention.megatitanium_pickaxe": "Megatitanium Pickaxe",
+      "entity.the_divine_intervention.e_scout": "E-Scout",
+      "effect.the_divine_intervention.purity": "Purity",
+      "effect.the_divine_intervention.corrosion": "Corrosion",
+      "entity.the_divine_intervention.cloned_phayrector": "Cloned Phayrector",
+      "item.the_divine_intervention.grenade": "Grenade",
+      "death.attack.devist.item": "%1$s has grown due to %2$s using %3$s",
+      "item.the_divine_intervention.assimilated_pig_spawn_egg": "Assimilated Pig Spawn Egg",
+      "item.the_divine_intervention.megatitanium_armor_helmet": "Megatitanium Helmet",
+      "attribute.the_divine_intervention.eternal_eye": "Eternal Eye",
+      "item.the_divine_intervention.enslaved_patroller_spawn_egg": "Enslaved Patroller Spawn Egg",
+      "item.the_divine_intervention.otherwordly_eye.description_0": "A biotech eye piece from what seems to be another world..",
+      "block.the_divine_intervention.afflicted_planks": "Afflicted Planks",
+      "item.the_divine_intervention.disguised_cow_spawn_egg": "Disguised Cow Spawn Egg",
+      "entity.the_divine_intervention.overmind": "Overmind",
+      "entity.the_divine_intervention.disguised_cow": "Disguised Cow",
+      "item.minecraft.tipped_arrow.effect.purification": "Arrow of Purification",
+      "entity.the_divine_intervention.butcher": "Butcher",
+      "block.the_divine_intervention.forgetmenot": "Forget-me-not",
+      "item.the_divine_intervention.disguised_chicken_spawn_egg": "Disguised Chicken Spawn Egg",
+      "entity.the_divine_intervention.disguised_pig": "Disguised Pig",
+      "item.minecraft.tipped_arrow.effect.evolution": "Arrow of Evolution",
+      "attribute.the_divine_intervention.megaversal": "Megaversal",
+      "item.the_divine_intervention.megaversal_pig_spawn_egg": "Megaversal Swine Spawn Egg",
+      "item.the_divine_intervention.invasioninfo.description_0": "Check Invasion points and current Phase",
+      "item.the_divine_intervention.butcher_spawn_egg": "Butcher Spawn Egg"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "the_divine_intervention",
+    "modName": "The Divine Intervention",
+    "version": "1.0.0",
+    "author": "user, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "geckolib"
+    ],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.thedivineintervention"
+  },
+  "mcreatorVersion": 202400452410
+}
