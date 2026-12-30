@@ -46,7 +46,6 @@ import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.nbt.CompoundTag;
 
-import net.mcreator.thedivineintervention.procedures.RelationsProcedure;
 import net.mcreator.thedivineintervention.procedures.InfectionMobProcedure;
 import net.mcreator.thedivineintervention.procedures.ClonedSearerKamikazeProcedure;
 import net.mcreator.thedivineintervention.init.TheDivineInterventionModEntities;
@@ -97,27 +96,7 @@ public class ClonedSearerEntity extends Monster implements GeoEntity {
 	@Override
 	protected void registerGoals() {
 		super.registerGoals();
-		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false) {
-			@Override
-			public boolean canUse() {
-				double x = ClonedSearerEntity.this.getX();
-				double y = ClonedSearerEntity.this.getY();
-				double z = ClonedSearerEntity.this.getZ();
-				Entity entity = ClonedSearerEntity.this;
-				Level world = ClonedSearerEntity.this.level();
-				return super.canUse() && RelationsProcedure.execute(entity);
-			}
-
-			@Override
-			public boolean canContinueToUse() {
-				double x = ClonedSearerEntity.this.getX();
-				double y = ClonedSearerEntity.this.getY();
-				double z = ClonedSearerEntity.this.getZ();
-				Entity entity = ClonedSearerEntity.this;
-				Level world = ClonedSearerEntity.this.level();
-				return super.canContinueToUse() && RelationsProcedure.execute(entity);
-			}
-		});
+		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
 		this.goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.2, false) {
 			@Override
 			protected double getAttackReachSqr(LivingEntity entity) {

@@ -13,7 +13,7 @@ import net.minecraft.core.BlockPos;
 
 public class AfflictedStairsBlock extends StairBlock {
 	public AfflictedStairsBlock() {
-		super(() -> Blocks.AIR.defaultBlockState(), BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(6f, 4f));
+		super(() -> Blocks.AIR.defaultBlockState(), BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(6f, 4f).dynamicShape());
 	}
 
 	@Override

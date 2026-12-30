@@ -34,7 +34,6 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityDimensions;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.util.Mth;
@@ -47,7 +46,6 @@ import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.nbt.CompoundTag;
 
-import net.mcreator.thedivineintervention.procedures.RelationsProcedure;
 import net.mcreator.thedivineintervention.init.TheDivineInterventionModEntities;
 
 import javax.annotation.Nullable;
@@ -99,27 +97,7 @@ public class ShockTrooperEntity extends Monster implements RangedAttackMob, GeoE
 	@Override
 	protected void registerGoals() {
 		super.registerGoals();
-		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false) {
-			@Override
-			public boolean canUse() {
-				double x = ShockTrooperEntity.this.getX();
-				double y = ShockTrooperEntity.this.getY();
-				double z = ShockTrooperEntity.this.getZ();
-				Entity entity = ShockTrooperEntity.this;
-				Level world = ShockTrooperEntity.this.level();
-				return super.canUse() && RelationsProcedure.execute(entity);
-			}
-
-			@Override
-			public boolean canContinueToUse() {
-				double x = ShockTrooperEntity.this.getX();
-				double y = ShockTrooperEntity.this.getY();
-				double z = ShockTrooperEntity.this.getZ();
-				Entity entity = ShockTrooperEntity.this;
-				Level world = ShockTrooperEntity.this.level();
-				return super.canContinueToUse() && RelationsProcedure.execute(entity);
-			}
-		});
+		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
 		this.goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.2, false) {
 			@Override
 			protected double getAttackReachSqr(LivingEntity entity) {

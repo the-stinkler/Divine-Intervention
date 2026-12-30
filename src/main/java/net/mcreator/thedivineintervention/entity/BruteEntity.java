@@ -30,7 +30,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 
-import net.mcreator.thedivineintervention.procedures.RelationsProcedure;
 import net.mcreator.thedivineintervention.procedures.InfectionMobProcedure;
 import net.mcreator.thedivineintervention.procedures.BruteLaunchProcedure;
 import net.mcreator.thedivineintervention.init.TheDivineInterventionModEntities;
@@ -55,27 +54,7 @@ public class BruteEntity extends Monster {
 	@Override
 	protected void registerGoals() {
 		super.registerGoals();
-		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false) {
-			@Override
-			public boolean canUse() {
-				double x = BruteEntity.this.getX();
-				double y = BruteEntity.this.getY();
-				double z = BruteEntity.this.getZ();
-				Entity entity = BruteEntity.this;
-				Level world = BruteEntity.this.level();
-				return super.canUse() && RelationsProcedure.execute(entity);
-			}
-
-			@Override
-			public boolean canContinueToUse() {
-				double x = BruteEntity.this.getX();
-				double y = BruteEntity.this.getY();
-				double z = BruteEntity.this.getZ();
-				Entity entity = BruteEntity.this;
-				Level world = BruteEntity.this.level();
-				return super.canContinueToUse() && RelationsProcedure.execute(entity);
-			}
-		});
+		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
 		this.goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.2, false) {
 			@Override
 			protected double getAttackReachSqr(LivingEntity entity) {

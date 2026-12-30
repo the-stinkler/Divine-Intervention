@@ -13,7 +13,7 @@ import net.minecraft.core.BlockPos;
 
 public class AfflictedButtonBlock extends ButtonBlock {
 	public AfflictedButtonBlock() {
-		super(BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f), BlockSetType.OAK, 30, true);
+		super(BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f).dynamicShape(), BlockSetType.OAK, 30, true);
 	}
 
 	@Override

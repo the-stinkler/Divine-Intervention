@@ -26,7 +26,6 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.Difficulty;
@@ -35,7 +34,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 
-import net.mcreator.thedivineintervention.procedures.RelationsProcedure;
 import net.mcreator.thedivineintervention.procedures.MedicHealProcedure;
 import net.mcreator.thedivineintervention.init.TheDivineInterventionModItems;
 import net.mcreator.thedivineintervention.init.TheDivineInterventionModEntities;
@@ -62,27 +60,7 @@ public class EMedicEntity extends Monster implements RangedAttackMob {
 	protected void registerGoals() {
 		super.registerGoals();
 		this.goalSelector.addGoal(1, new AvoidEntityGoal<>(this, LivingEntity.class, (float) 6, 1, 1.2));
-		this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false) {
-			@Override
-			public boolean canUse() {
-				double x = EMedicEntity.this.getX();
-				double y = EMedicEntity.this.getY();
-				double z = EMedicEntity.this.getZ();
-				Entity entity = EMedicEntity.this;
-				Level world = EMedicEntity.this.level();
-				return super.canUse() && RelationsProcedure.execute(entity);
-			}
-
-			@Override
-			public boolean canContinueToUse() {
-				double x = EMedicEntity.this.getX();
-				double y = EMedicEntity.this.getY();
-				double z = EMedicEntity.this.getZ();
-				Entity entity = EMedicEntity.this;
-				Level world = EMedicEntity.this.level();
-				return super.canContinueToUse() && RelationsProcedure.execute(entity);
-			}
-		});
+		this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
 		this.goalSelector.addGoal(3, new MeleeAttackGoal(this, 1.2, false) {
 			@Override
 			protected double getAttackReachSqr(LivingEntity entity) {

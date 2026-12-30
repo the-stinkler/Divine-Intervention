@@ -1,19 +1,44 @@
 package net.mcreator.thedivineintervention.procedures;
 
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.LivingEntity;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.eventbus.api.Event;
+import net.minecraftforge.event.entity.EntityJoinLevelEvent;
+
+import net.minecraft.world.scores.PlayerTeam;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.tags.TagKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.registries.Registries;
 
-import net.mcreator.thedivineintervention.init.TheDivineInterventionModAttributes;
+import javax.annotation.Nullable;
 
+@Mod.EventBusSubscriber
 public class RelationsProcedure {
-	public static boolean execute(Entity entity) {
+	@SubscribeEvent
+	public static void onEntitySpawned(EntityJoinLevelEvent event) {
+		execute(event, event.getEntity());
+	}
+
+	public static void execute(Entity entity) {
+		execute(null, entity);
+	}
+
+	private static void execute(@Nullable Event event, Entity entity) {
 		if (entity == null)
-			return false;
-		return (entity instanceof Mob _mobEnt ? (Entity) _mobEnt.getTarget() : null) == null
-				? false
-				: entity instanceof LivingEntity _livingEntity2 && _livingEntity2.getAttributes().hasAttribute(TheDivineInterventionModAttributes.MEGAVERSAL.get())
-						&& !(entity instanceof LivingEntity _livingEntity4 && _livingEntity4.getAttributes().hasAttribute(TheDivineInterventionModAttributes.MEGAVERSAL.get()))
-						&& (entity instanceof Mob _mobEnt ? (Entity) _mobEnt.getTarget() : null).isAlive();
+			return;
+		if (entity.getType().is(TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("divine_intervention:megaversal")))) {
+			{
+				Entity _entityTeam = entity;
+				PlayerTeam _pt = _entityTeam.level().getScoreboard().getPlayerTeam("megaversal");
+				if (_pt != null) {
+					if (_entityTeam instanceof Player _player)
+						_entityTeam.level().getScoreboard().addPlayerToTeam(_player.getGameProfile().getName(), _pt);
+					else
+						_entityTeam.level().getScoreboard().addPlayerToTeam(_entityTeam.getStringUUID(), _pt);
+				}
+			}
+		}
 	}
 }

@@ -13,7 +13,7 @@ import net.minecraft.core.BlockPos;
 
 public class AfflictedPressurePlateBlock extends PressurePlateBlock {
 	public AfflictedPressurePlateBlock() {
-		super(Sensitivity.EVERYTHING, BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f).forceSolidOn(), BlockSetType.OAK);
+		super(Sensitivity.EVERYTHING, BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f).dynamicShape().forceSolidOn(), BlockSetType.OAK);
 	}
 
 	@Override

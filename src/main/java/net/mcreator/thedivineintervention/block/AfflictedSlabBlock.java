@@ -12,7 +12,7 @@ import net.minecraft.core.BlockPos;
 
 public class AfflictedSlabBlock extends SlabBlock {
 	public AfflictedSlabBlock() {
-		super(BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f));
+		super(BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f).dynamicShape());
 	}
 
 	@Override

@@ -12,7 +12,7 @@ import net.minecraft.core.BlockPos;
 
 public class AfflictedFenceBlock extends FenceBlock {
 	public AfflictedFenceBlock() {
-		super(BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f).forceSolidOn());
+		super(BlockBehaviour.Properties.of().ignitedByLava().instrument(NoteBlockInstrument.BASS).sound(SoundType.WOOD).strength(4f, 6f).dynamicShape().forceSolidOn());
 	}
 
 	@Override

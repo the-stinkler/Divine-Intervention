@@ -22,8 +22,8 @@
       "registry_name": "otherwordly_eye",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/OtherwordlyEyeItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/otherwordly_eye.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/otherwordly_eye.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/OtherwordlyEyeItem.java"
         ]
       }
     },
@@ -77,9 +77,9 @@
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/item/afflicted_stone.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_stone.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_stone.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stone.json",
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedStoneBlock.java",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stone.json"
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_stone.json"
         ]
       }
     },
@@ -140,9 +140,9 @@
       "registry_name": "afflicted_plains",
       "metadata": {
         "files": [
+          "src/main/resources/data/the_divine_intervention/worldgen/configured_feature/afflicted_plains_tree.json",
           "src/main/resources/data/the_divine_intervention/worldgen/placed_feature/afflicted_plains_tree.json",
-          "src/main/resources/data/the_divine_intervention/worldgen/biome/afflicted_plains.json",
-          "src/main/resources/data/the_divine_intervention/worldgen/configured_feature/afflicted_plains_tree.json"
+          "src/main/resources/data/the_divine_intervention/worldgen/biome/afflicted_plains.json"
         ]
       }
     },
@@ -167,11 +167,11 @@
       "registry_name": "ammonite_ore",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/blockstates/ammonite_ore.json",
-          "src/main/java/net/mcreator/thedivineintervention/block/AmmoniteOreBlock.java",
-          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ammonite_ore.json",
           "src/main/resources/assets/the_divine_intervention/models/item/ammonite_ore.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/ammonite_ore.json"
+          "src/main/java/net/mcreator/thedivineintervention/block/AmmoniteOreBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/ammonite_ore.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ammonite_ore.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/ammonite_ore.json"
         ]
       }
     },
@@ -183,8 +183,8 @@
       "registry_name": "titanium_ingot",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/TitaniumIngotItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/titanium_ingot.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/titanium_ingot.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/TitaniumIngotItem.java"
         ]
       }
     },
@@ -196,8 +196,8 @@
       "registry_name": "ammonitan_pickaxe",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_pickaxe.json",
-          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanPickaxeItem.java"
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanPickaxeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_pickaxe.json"
         ]
       }
     },
@@ -209,8 +209,8 @@
       "registry_name": "ammonitan_axe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanAxeItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_axe.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_axe.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanAxeItem.java"
         ]
       }
     },
@@ -248,8 +248,8 @@
       "registry_name": "ammonitan_hoe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanHoeItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_hoe.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_hoe.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanHoeItem.java"
         ]
       }
     },
@@ -323,9 +323,9 @@
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_boots.json",
           "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_leggings.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_chestplate.json",
           "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_helmet.json",
-          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanArmorItem.java"
+          "src/main/java/net/mcreator/thedivineintervention/item/AmmonitanArmorItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ammonitan_armor_chestplate.json"
         ]
       }
     },
@@ -385,8 +385,8 @@
       "registry_name": "megatitanium_pickaxe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumPickaxeItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_pickaxe.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_pickaxe.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumPickaxeItem.java"
         ]
       }
     },
@@ -411,8 +411,8 @@
       "registry_name": "megatitanium_sword",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_sword.json",
-          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumSwordItem.java"
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumSwordItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_sword.json"
         ]
       }
     },
@@ -424,8 +424,8 @@
       "registry_name": "megatitanium_shovel",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumShovelItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_shovel.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_shovel.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumShovelItem.java"
         ]
       }
     },
@@ -437,8 +437,8 @@
       "registry_name": "megatitanium_hoe",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_hoe.json",
-          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumHoeItem.java"
+          "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumHoeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_hoe.json"
         ]
       }
     },
@@ -511,10 +511,10 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_helmet.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_leggings.json",
           "src/main/java/net/mcreator/thedivineintervention/item/MegatitaniumArmorItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_chestplate.json",
           "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_boots.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_leggings.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/megatitanium_armor_chestplate.json"
         ]
       }
     },
@@ -575,13 +575,13 @@
       "metadata": {
         "files": [
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/forgetmenot.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/forgetmenot.json",
-          "src/main/resources/data/the_divine_intervention/worldgen/configured_feature/forgetmenot.json",
-          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/forgetmenot_biome_modifier.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/forgetmenot.json",
           "src/main/resources/data/the_divine_intervention/worldgen/placed_feature/forgetmenot.json",
           "src/main/resources/assets/the_divine_intervention/blockstates/forgetmenot.json",
+          "src/main/resources/data/the_divine_intervention/forge/biome_modifier/forgetmenot_biome_modifier.json",
           "src/main/java/net/mcreator/thedivineintervention/block/ForgetmenotBlock.java",
-          "src/main/resources/assets/the_divine_intervention/models/block/forgetmenot.json"
+          "src/main/resources/data/the_divine_intervention/worldgen/configured_feature/forgetmenot.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/forgetmenot.json"
         ]
       }
     },
@@ -595,9 +595,9 @@
         "files": [
           "src/main/resources/assets/the_divine_intervention/blockstates/titanium_ore.json",
           "src/main/java/net/mcreator/thedivineintervention/block/TitaniumOreBlock.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/titanium_ore.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/titanium_ore.json",
           "src/main/resources/assets/the_divine_intervention/models/block/titanium_ore.json",
-          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/titanium_ore.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/titanium_ore.json"
         ]
       }
     },
@@ -654,11 +654,11 @@
       "registry_name": "afflicted_wood",
       "metadata": {
         "files": [
-          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_wood.json",
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedWoodBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_wood.json",
           "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_wood.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_wood.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_wood.json"
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_wood.json"
         ]
       }
     },
@@ -670,11 +670,11 @@
       "registry_name": "afflicted_log",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_log.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_log.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_log.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedLogBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_log.json",
           "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_log.json",
-          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedLogBlock.java"
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_log.json"
         ]
       }
     },
@@ -689,8 +689,8 @@
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedPlanksBlock.java",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_planks.json",
           "src/main/resources/assets/the_divine_intervention/models/item/afflicted_planks.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_planks.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_planks.json"
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_planks.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_planks.json"
         ]
       }
     },
@@ -702,11 +702,11 @@
       "registry_name": "afflicted_leaves",
       "metadata": {
         "files": [
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedLeavesBlock.java",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_leaves.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_leaves.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_leaves.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_leaves.json",
-          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedLeavesBlock.java"
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_leaves.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_leaves.json"
         ]
       }
     },
@@ -718,12 +718,12 @@
       "registry_name": "afflicted_stairs",
       "metadata": {
         "files": [
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_stairs.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stairs_outer.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_stairs.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_stairs.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_stairs.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stairs.json",
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedStairsBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stairs.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_stairs.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_stairs_inner.json"
         ]
       }
@@ -739,9 +739,9 @@
           "src/main/resources/assets/the_divine_intervention/models/item/afflicted_slab.json",
           "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_slab.json",
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedSlabBlock.java",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_slab_top.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_slab.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_slab.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_slab_top.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_slab_full.json"
         ]
       }
@@ -755,12 +755,12 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_post.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_fence.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_inventory.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_fence.json",
-          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedFenceBlock.java",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_fence.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence.json"
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/AfflictedFenceBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_fence.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_fence.json"
         ]
       }
     },
@@ -773,13 +773,13 @@
       "metadata": {
         "files": [
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_fence_gate.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_fence_gate.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_open.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_fence_gate.json",
           "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_wall_open.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_wall.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_open.json",
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedFenceGateBlock.java",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate.json"
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate_wall.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_fence_gate.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_fence_gate.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_fence_gate.json"
         ]
       }
     },
@@ -791,12 +791,12 @@
       "registry_name": "afflicted_pressure_plate",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_pressure_plate.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_pressure_plate_down.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_pressure_plate.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_pressure_plate.json",
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedPressurePlateBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_pressure_plate_down.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_pressure_plate.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_pressure_plate.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/afflicted_pressure_plate.json"
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_pressure_plate.json"
         ]
       }
     },
@@ -808,13 +808,13 @@
       "registry_name": "afflicted_button",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button_inventory.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button_pressed.json",
-          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_button.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button.json",
           "src/main/resources/assets/the_divine_intervention/models/item/afflicted_button.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_button.json",
           "src/main/java/net/mcreator/thedivineintervention/block/AfflictedButtonBlock.java",
-          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button.json"
+          "src/main/resources/assets/the_divine_intervention/blockstates/afflicted_button.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/afflicted_button.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button_pressed.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/afflicted_button_inventory.json"
         ]
       }
     },
@@ -946,11 +946,11 @@
       "registry_name": "flesh_block",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/block/FleshBlockBlock.java",
-          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/flesh_block.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/flesh_block.json",
           "src/main/resources/assets/the_divine_intervention/blockstates/flesh_block.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/flesh_block.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/flesh_block.json"
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/flesh_block.json",
+          "src/main/java/net/mcreator/thedivineintervention/block/FleshBlockBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/flesh_block.json"
         ]
       }
     },
@@ -974,11 +974,11 @@
       "registry_name": "ticking_afflicted_dirt",
       "metadata": {
         "files": [
-          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_afflicted_dirt.json",
           "src/main/resources/assets/the_divine_intervention/models/item/ticking_afflicted_dirt.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_afflicted_dirt.json",
           "src/main/resources/assets/the_divine_intervention/models/block/ticking_afflicted_dirt.json",
-          "src/main/java/net/mcreator/thedivineintervention/block/TickingAfflictedDirtBlock.java"
+          "src/main/java/net/mcreator/thedivineintervention/block/TickingAfflictedDirtBlock.java",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_afflicted_dirt.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_afflicted_dirt.json"
         ]
       }
     },
@@ -991,10 +991,10 @@
       "metadata": {
         "files": [
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_aff_stone.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/ticking_aff_stone.json",
           "src/main/java/net/mcreator/thedivineintervention/block/TickingAffStoneBlock.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/ticking_aff_stone.json",
           "src/main/resources/assets/the_divine_intervention/blockstates/ticking_aff_stone.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/ticking_aff_stone.json"
+          "src/main/resources/assets/the_divine_intervention/models/block/ticking_aff_stone.json"
         ]
       }
     },
@@ -1006,11 +1006,11 @@
       "registry_name": "ticking_flesh_block",
       "metadata": {
         "files": [
+          "src/main/resources/assets/the_divine_intervention/models/item/ticking_flesh_block.json",
+          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_flesh_block.json",
           "src/main/resources/assets/the_divine_intervention/models/block/ticking_flesh_block.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_flesh_block.json",
-          "src/main/java/net/mcreator/thedivineintervention/block/TickingFleshBlockBlock.java",
-          "src/main/resources/assets/the_divine_intervention/blockstates/ticking_flesh_block.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/ticking_flesh_block.json"
+          "src/main/java/net/mcreator/thedivineintervention/block/TickingFleshBlockBlock.java"
         ]
       }
     },
@@ -1022,11 +1022,11 @@
       "registry_name": "devist_sand",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/blockstates/devist_sand.json",
           "src/main/java/net/mcreator/thedivineintervention/block/DevistSandBlock.java",
-          "src/main/resources/assets/the_divine_intervention/models/block/devist_sand.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/devist_sand.json",
-          "src/main/resources/assets/the_divine_intervention/models/item/devist_sand.json"
+          "src/main/resources/assets/the_divine_intervention/blockstates/devist_sand.json",
+          "src/main/resources/assets/the_divine_intervention/models/item/devist_sand.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/devist_sand.json"
         ]
       }
     },
@@ -1038,11 +1038,11 @@
       "registry_name": "ticking_devist_sand",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/block/TickingDevistSandBlock.java",
-          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_devist_sand.json",
           "src/main/resources/assets/the_divine_intervention/models/item/ticking_devist_sand.json",
+          "src/main/resources/assets/the_divine_intervention/models/block/ticking_devist_sand.json",
+          "src/main/resources/data/the_divine_intervention/loot_tables/blocks/ticking_devist_sand.json",
           "src/main/resources/assets/the_divine_intervention/blockstates/ticking_devist_sand.json",
-          "src/main/resources/assets/the_divine_intervention/models/block/ticking_devist_sand.json"
+          "src/main/java/net/mcreator/thedivineintervention/block/TickingDevistSandBlock.java"
         ]
       }
     },
@@ -1154,8 +1154,8 @@
       "registry_name": "phase_config",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/phase_config.json",
-          "src/main/java/net/mcreator/thedivineintervention/item/PhaseConfigItem.java"
+          "src/main/java/net/mcreator/thedivineintervention/item/PhaseConfigItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/phase_config.json"
         ]
       }
     },
@@ -1624,8 +1624,8 @@
       "registry_name": "blue_orb",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/BlueOrbItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/blue_orb.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/blue_orb.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/BlueOrbItem.java"
         ]
       }
     },
@@ -1726,8 +1726,8 @@
       "registry_name": "pulse_gun",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/thedivineintervention/item/PulseGunItem.java",
-          "src/main/resources/assets/the_divine_intervention/models/item/pulse_gun.json"
+          "src/main/resources/assets/the_divine_intervention/models/item/pulse_gun.json",
+          "src/main/java/net/mcreator/thedivineintervention/item/PulseGunItem.java"
         ]
       }
     },
@@ -1919,9 +1919,9 @@
       "registry_name": "cultist_hideout",
       "metadata": {
         "files": [
-          "src/main/resources/data/the_divine_intervention/worldgen/template_pool/cultist_hideout.json",
           "src/main/resources/data/the_divine_intervention/worldgen/structure/cultist_hideout.json",
-          "src/main/resources/data/the_divine_intervention/worldgen/structure_set/cultist_hideout.json"
+          "src/main/resources/data/the_divine_intervention/worldgen/structure_set/cultist_hideout.json",
+          "src/main/resources/data/the_divine_intervention/worldgen/template_pool/cultist_hideout.json"
         ]
       }
     },
@@ -2168,10 +2168,10 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/block/devist_vines.json",
-          "src/main/resources/assets/the_divine_intervention/blockstates/devist_vines.json",
           "src/main/resources/assets/the_divine_intervention/models/item/devist_vines.json",
           "src/main/resources/data/the_divine_intervention/loot_tables/blocks/devist_vines.json",
-          "src/main/java/net/mcreator/thedivineintervention/block/DevistVinesBlock.java"
+          "src/main/java/net/mcreator/thedivineintervention/block/DevistVinesBlock.java",
+          "src/main/resources/assets/the_divine_intervention/blockstates/devist_vines.json"
         ]
       }
     },
@@ -2314,8 +2314,8 @@
       "registry_name": "acid_charge",
       "metadata": {
         "files": [
-          "src/main/resources/assets/the_divine_intervention/models/item/acid_charge.json",
-          "src/main/java/net/mcreator/thedivineintervention/item/AcidChargeItem.java"
+          "src/main/java/net/mcreator/thedivineintervention/item/AcidChargeItem.java",
+          "src/main/resources/assets/the_divine_intervention/models/item/acid_charge.json"
         ]
       }
     },
@@ -3025,8 +3025,8 @@
         "files": [
           "src/main/resources/assets/the_divine_intervention/models/item/converted_e_trooper_spawn_egg.json",
           "src/main/java/net/mcreator/thedivineintervention/client/renderer/ConvertedETrooperRenderer.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/model/ConvertedETrooperModel.java",
-          "src/main/java/net/mcreator/thedivineintervention/entity/ConvertedETrooperEntity.java"
+          "src/main/java/net/mcreator/thedivineintervention/entity/ConvertedETrooperEntity.java",
+          "src/main/java/net/mcreator/thedivineintervention/entity/model/ConvertedETrooperModel.java"
         ]
       }
     },
@@ -3142,25 +3142,6 @@
       }
     },
     {
-      "name": "Relations",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "relations",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/thedivineintervention/procedures/RelationsProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ],
-        "return_type": "logic"
-      }
-    },
-    {
       "name": "Bomber",
       "type": "livingentity",
       "compiles": true,
@@ -3217,6 +3198,42 @@
           "src/main/resources/data/the_divine_intervention/forge/biome_modifier/biobomb_biome_modifier.json",
           "src/main/java/net/mcreator/thedivineintervention/entity/BiobombEntity.java",
           "src/main/resources/assets/the_divine_intervention/models/item/biobomb_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Relations",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "relations",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/RelationsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TeamCreation",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "team_creation",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedivineintervention/procedures/TeamCreationProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
         ]
       }
     }
@@ -3396,6 +3413,42 @@
       "CUSTOM:ClonedSearer",
       "CUSTOM:Woolhaven"
     ],
+    "ENTITIES:divine_intervention:megaversal": [
+      "CUSTOM:AssimilatedChicken",
+      "CUSTOM:AssimilatedCow",
+      "CUSTOM:AssimilatedPig",
+      "CUSTOM:AssimilatedSheep",
+      "CUSTOM:Biobomb",
+      "CUSTOM:Bomber",
+      "CUSTOM:Brute",
+      "CUSTOM:Butcher",
+      "CUSTOM:ClonedPhayrector",
+      "CUSTOM:ClonedSacculite",
+      "CUSTOM:ClonedSearer",
+      "CUSTOM:DevistZombie",
+      "CUSTOM:DisguisedChicken",
+      "CUSTOM:DisguisedCow",
+      "CUSTOM:DisguisedPig",
+      "CUSTOM:DisguisedSheep",
+      "CUSTOM:EGrenadier",
+      "CUSTOM:EMedic",
+      "CUSTOM:EScout",
+      "CUSTOM:ETrooper",
+      "CUSTOM:EnslavedPatroller",
+      "CUSTOM:FlyingSacculite",
+      "CUSTOM:Gunner",
+      "CUSTOM:Hatcher",
+      "CUSTOM:Larva",
+      "CUSTOM:MegaversalChicken",
+      "CUSTOM:MegaversalCow",
+      "CUSTOM:MegaversalPig",
+      "CUSTOM:MegaversalSheep",
+      "CUSTOM:Murus",
+      "CUSTOM:Overmind",
+      "CUSTOM:ShockTrooper",
+      "CUSTOM:Summoner",
+      "CUSTOM:Woolhaven"
+    ],
     "ITEMS:minecraft:hoes": [
       "~CUSTOM:MegatitaniumHoe",
       "~CUSTOM:AmmonitanHoe"
@@ -3539,9 +3592,6 @@
       "EntityWindCharge",
       "EntityWitherSkull"
     ],
-    "BLOCKS:minecraft:needs_iron_tool": [
-      "~CUSTOM:AmmoniteOre"
-    ],
     "ENTITIES:mod:fodder": [
       "CUSTOM:AssimilatedChicken",
       "CUSTOM:AssimilatedCow",
@@ -3554,6 +3604,9 @@
       "CUSTOM:Gunner",
       "CUSTOM:Hatcher",
       "CUSTOM:Summoner"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CUSTOM:AmmoniteOre"
     ],
     "ITEMS:minecraft:pickaxes": [
       "~CUSTOM:MegatitaniumPickaxe",

@@ -29,7 +29,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 
-import net.mcreator.thedivineintervention.procedures.RelationsProcedure;
 import net.mcreator.thedivineintervention.procedures.InfectionMobProcedure;
 import net.mcreator.thedivineintervention.init.TheDivineInterventionModEntities;
 
@@ -55,27 +54,7 @@ public class MegaversalChickenEntity extends Monster implements RangedAttackMob 
 	@Override
 	protected void registerGoals() {
 		super.registerGoals();
-		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false) {
-			@Override
-			public boolean canUse() {
-				double x = MegaversalChickenEntity.this.getX();
-				double y = MegaversalChickenEntity.this.getY();
-				double z = MegaversalChickenEntity.this.getZ();
-				Entity entity = MegaversalChickenEntity.this;
-				Level world = MegaversalChickenEntity.this.level();
-				return super.canUse() && RelationsProcedure.execute(entity);
-			}
-
-			@Override
-			public boolean canContinueToUse() {
-				double x = MegaversalChickenEntity.this.getX();
-				double y = MegaversalChickenEntity.this.getY();
-				double z = MegaversalChickenEntity.this.getZ();
-				Entity entity = MegaversalChickenEntity.this;
-				Level world = MegaversalChickenEntity.this.level();
-				return super.canContinueToUse() && RelationsProcedure.execute(entity);
-			}
-		});
+		this.targetSelector.addGoal(1, new NearestAttackableTargetGoal(this, LivingEntity.class, false, false));
 		this.goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.2, false) {
 			@Override
 			protected double getAttackReachSqr(LivingEntity entity) {
